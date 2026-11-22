@@ -1,0 +1,80 @@
+﻿Question,Category,Original_Model_Response,Fine_Tuned_Model_Response
+What products does the computer shop sell?,Seen,"I'm sorry, but I don't have enough information to answer your question. Can you please provide more context or clarify what specific product you're referring to?","The computer shop sells a wide range of products, including but not limited to:
+
+- Computers and peripherals such as printers, scanners, and mice.
+- Software programs for computers and other devices.
+- Accessories like cables, adapters, and case accessories.
+- Hardware components such as hard drives, RAM, and motherboards.
+- Network equipment like routers and switches.
+- Storage media like SSDs and HDDs.
+- Office supplies like paper, ink cartridges, and toner cartridges.
+- Gaming hardware like gaming consoles and controllers.
+- Digital cameras and photo editing software.
+- Educational materials like textbooks and educational software.
+
+The specific products sold may vary depending on the location and type of business."
+Does the shop sell laptops?,Seen,"Yes, the shop does sell laptops. Laptops are a type of electronic device that can be purchased and used for various purposes such as work, entertainment, or gaming. The shop may have a variety of models and sizes to meet different customer needs.","Yes, we do sell laptops."
+Can I upgrade my laptop RAM?,Seen,"Yes, you can upgrade your laptop's RAM. Here are the steps to do so:
+
+1. Check if your laptop has an onboard memory (RAM) or if it uses external RAM.
+
+2. If your laptop has an onboard memory, you can replace it with a higher capacity one. You will need to purchase a new motherboard and add the new RAM module to the existing slots.
+
+3. If your laptop does not have an onboard memory, you may be able to upgrade the RAM using a RAM replacement kit. This involves removing the old RAM modules from the motherboard and replacing them with new ones.
+
+4. When installing the new RAM modules, make sure they are compatible with your laptop's motherboard and power supply unit (PSU).
+
+5. After","Yes, you can upgrade your laptop's RAM. However, it is important to note that upgrading the RAM will not increase the speed of your computer. The RAM capacity is just one part of the computer's performance and should be considered in conjunction with other factors such as the processor, graphics card, storage, and cooling system.
+
+If you want to improve the performance of your computer, consider upgrading the hard drive or adding more RAM. You can also consider using a solid-state drive (SSD) instead of an HDD for faster boot times and better performance."
+Does the shop provide technical support?,Seen,"Yes, our shop provides technical support to customers who have issues with their products or services. Our team of experts is available 24/7 to assist you with any questions or concerns you may have. We also offer online chat and phone support options for those who prefer that format.","Yes, we do offer technical support to our customers. You can contact us by phone or email for assistance with any issues you may have. We also have a dedicated customer service team available 24/7 who will be happy to assist you in resolving your problems."
+What computer would you recommend for a university student?,Unseen,"As an AI language model, I don't have personal preferences or opinions about specific products or brands. However, there are many reputable and popular computers available in the market that can be suitable for university students.
+
+Some of the most popular options include:
+
+1. Apple MacBook Pro: This is one of the best laptops for university students due to its powerful processor, high-resolution display, and excellent battery life.
+
+2. Dell XPS 13: It's a budget-friendly laptop with a sleek design and good performance.
+
+3. Lenovo ThinkPad T450: It offers a good balance between price and performance, making it a great option for students who want a budget-friendly laptop.
+
+4. HP Spectre x360: It has a","For a university student, it is recommended to choose a laptop or desktop computer that has good battery life and fast processing speed. A laptop with a 15-inch screen size is ideal as it provides ample space for studying and working while still being portable. Desktop computers have better storage capacity and can be used for both personal use and work. It's also important to consider the brand of the computer, as some brands may offer more features than others."
+My laptop is running slowly. What general steps can I try?,Unseen,"There are several things you can do to improve the performance of your laptop:
+
+1. Update your drivers: Make sure that all your hardware components, including your graphics card and RAM, are up-to-date with the latest drivers.
+
+2. Clean your laptop: Dust and debris can slow down your laptop's performance. Use a microfiber cloth or a soft brush to clean your laptop's surface.
+
+3. Disable unnecessary programs: Some programs can consume a lot of system resources, so disable them if possible. You can usually find this option in the ""Settings"" menu on your laptop.
+
+4. Optimize your settings: Check your laptop's settings to see if there are any options that can be adjusted to speed up your computer. For example, you may","1. Check for malware or viruses: Malware and viruses can slow down your laptop's performance. Use a reputable antivirus software to scan your device.
+
+2. Update drivers: Outdated drivers can cause your laptop to run slower. Go to the manufacturer's website and download the latest driver for your laptop.
+
+3. Clean your laptop: Dust, dirt, and other debris can clog your laptop's ports and connectors, slowing it down. Use a microfiber cloth to clean your laptop.
+
+4. Upgrade your RAM: If you have an older laptop with limited RAM, upgrading to a faster one may help speed up your laptop's performance.
+
+5. Disable unnecessary programs: Some programs can slow down your laptop's performance by constantly checking for updates or downloading"
+Can an SSD improve computer performance?,Unseen,"Yes, an SSD can significantly improve computer performance by providing faster access to data and reducing the need for frequent disk writes. Here are some key points about how an SSD can benefit your computer:
+
+1. Faster Data Access: An SSD is much faster than a hard drive because it doesn't require mechanical rotation or spinning disks. This means that you can access data more quickly, especially when dealing with large files.
+
+2. Reduced Disk Writes: With an SSD, you don't have to write data to the hard drive every time you want to save a file. Instead, you can simply copy the file to the SSD and then use the SSD's read/write capabilities to access the data.
+
+3. Improved Performance: Since an SSD doesn't require any physical movement","Yes, an SSD can significantly improve computer performance by providing faster access to data and reducing the need for frequent disk writes."
+What components should I consider when choosing a gaming PC?,Unseen,"Choosing the right gaming PC involves considering several factors to ensure you get the best performance and features for your needs. Here are some key components to consider:
+
+1. **Processor (CPU)**: The CPU is the brain of your computer, responsible for executing instructions and managing data processing tasks. Choose an Intel or AMD processor that matches your budget and specifications.
+
+2. **Memory (RAM)**: RAM is crucial for running multiple programs simultaneously and handling temporary storage. Aim for at least 8GB of RAM if you plan on playing games with high frame rates.
+
+3. **Storage**: Depending on your needs, choose between SSDs (Solid State Drives) or HDDs (Hard Disk Drives). SSDs are faster but less durable than HDDs","Choosing the right gaming PC is an important decision that involves several factors, including your budget, specifications, and personal preferences. Here are some key considerations to help you make an informed choice:
+
+1. Processor: The processor determines how fast your PC can run games and other tasks. Look for a processor with at least 2 GHz clock speed and at least 8 cores.
+
+2. RAM: You'll need enough RAM to handle all of your games and applications. Aim for at least 8 GB or more if possible.
+
+3. Storage: Your PC needs plenty of storage space to store your games, software, and other files. Consider a solid-state drive (SSD) over a traditional hard disk drive (HDD).
+
+4. Graphics Card:"

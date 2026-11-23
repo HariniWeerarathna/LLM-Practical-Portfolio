@@ -1,0 +1,46 @@
+[
+  {
+    "role": "user",
+    "content": "What are the distinctive subject areas and award projects in Software Engineering, Computer Science, and Computer Networks?"
+  },
+  {
+    "role": "assistant",
+    "content": "Based on the provided context and knowledge graph facts, here are the distinctive subject areas and award projects for each program:\n\n**Software Engineering**\n- Distinctive subject areas: \n  * Broader computing perspective in the first year\n  * Core software engineering body of knowledge in the second and third years\n- Award project: \n  * An individual award project that allow students to showcase their learning over the years\n\n**Computer Science**\n- Distinctive subject areas: \n  * A broader computing perspective in the first year\n  * Core Computer Science body of knowledge in the second and third years\n- Award project: \n  * An individual award project that allow students to showcase their learning over the years\n\n**Computer Networks**\n- Distinctive subject areas: \n  * Core and emerging subject areas in Computer Networks\n- Award project: \n  * An individual award project that allow students to showcase their learning over the years",
+    "sources": [
+      {
+        "filename": "COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf",
+        "page": 15,
+        "score": 3.947,
+        "snippet": "COMPUTING AWARDS HANDBOOK \n \nNSBM|Faculty of Computing \n \nBachelor of Science (Honours) in Computer Networks \nBSc (Honours) in Computer Networks program at NSBM Faculty of Computing is carefully designed in line \nwith the latest subject benchmarks for Computer Networks undergraduate awards and aims to produce \ncompetent and well moulded network professionals who are capable of developing and managing \ncomplex network systems.  \nOverview of the Program \nThis is a four-year degree program that aim..."
+      },
+      {
+        "filename": "COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf",
+        "page": 9,
+        "score": 1.619,
+        "snippet": "COMPUTING AWARDS HANDBOOK \n \nNSBM|Faculty of Computing \nBachelor of Science (Honours) in Software Engineering \nBSc (Honours) in Software Engineering program at NSBM Faculty of Computing is carefully designed in \nline with the latest ACM and IEEE guidelines for Software Engineering undergraduate awards and aims to \nproduce competent and well molded computer professionals who can engineer the design and \nconstruction of complex software systems. \nOVERVIEW OF THE PROGRAM \nThe program is structured ..."
+      },
+      {
+        "filename": "COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf",
+        "page": 5,
+        "score": 0.176,
+        "snippet": "COMPUTING AWARDS HANDBOOK \n \nNSBM|Faculty of Computing \n \nUniversity Grants Commission & Ministry of Higher education approved degrees offered by NSBM \nGreen University Town \nBSc in Management Information Systems (Special) \nBSc (Hons) in Software Engineering \nBSc (Hons) in Computer Science \nBSc (Hons) in Computer Networks \nBSc in Multimedia"
+      },
+      {
+        "filename": "COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf",
+        "page": 12,
+        "score": -0.544,
+        "snippet": "COMPUTING AWARDS HANDBOOK \n \nNSBM|Faculty of Computing \n \nBachelor of Science (Honours) in Computer Science \nBSc (Honours) in Computer Science Program at NSBM Faculty of Computing is carefully designed in line \nwith the latest ACM and IEEE guidelines for Computer Science undergraduate awards and aims to produce \ncompetent and well moulded computer professionals who have sound technical foundation in computer \nscience and the ability to creatively apply computer and related technologies to practi..."
+      }
+    ],
+    "graph_facts": [],
+    "telemetry": {
+      "retrieval_s": 4.0769544999348,
+      "total_s": 61.94063389999792,
+      "candidates": 10,
+      "retry_count": 0,
+      "retrieval_quality": "acceptable",
+      "retrieval_confidence": 1.0,
+      "translated_query": null
+    }
+  }
+]

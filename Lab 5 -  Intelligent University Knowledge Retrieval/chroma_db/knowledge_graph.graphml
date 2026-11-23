@@ -1,0 +1,3239 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d11" for="edge" attr.name="credits" attr.type="string"/>
+<key id="d10" for="edge" attr.name="module_type" attr.type="string"/>
+<key id="d9" for="edge" attr.name="page" attr.type="long"/>
+<key id="d8" for="edge" attr.name="source_file" attr.type="string"/>
+<key id="d7" for="edge" attr.name="file_hash" attr.type="string"/>
+<key id="d6" for="edge" attr.name="label" attr.type="string"/>
+<key id="d5" for="node" attr.name="code" attr.type="string"/>
+<key id="d4" for="node" attr.name="duration" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_file" attr.type="string"/>
+<key id="d2" for="node" attr.name="aliases" attr.type="string"/>
+<key id="d1" for="node" attr.name="name" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="PROGRAMME::bachelor_of_science_in_management_information_systems_special">
+  <data key="d0">Programme</data>
+  <data key="d1">Bachelor of Science in Management Information Systems (Special)</data>
+  <data key="d2">BSc in Management Information Systems (Special)|BSc MIS (Special)</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d4">4 years</data>
+</node>
+<node id="PROGRAMME::bachelor_of_science_honours_in_software_engineering">
+  <data key="d0">Programme</data>
+  <data key="d1">Bachelor of Science (Honours) in Software Engineering</data>
+  <data key="d2">BSc (Honours) in Software Engineering|BSc (Hons) in Software Engineering</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d4">4 years</data>
+</node>
+<node id="PROGRAMME::bachelor_of_science_honours_in_computer_science">
+  <data key="d0">Programme</data>
+  <data key="d1">Bachelor of Science (Honours) in Computer Science</data>
+  <data key="d2">BSc (Honours) in Computer Science|BSc (Hons) in Computer Science</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d4">4 years</data>
+</node>
+<node id="PROGRAMME::bachelor_of_science_honours_in_computer_networks">
+  <data key="d0">Programme</data>
+  <data key="d1">Bachelor of Science (Honours) in Computer Networks</data>
+  <data key="d2">BSc (Honours) in Computer Networks|BSc (Hons) in Computer Networks</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d4">4 years</data>
+</node>
+<node id="PROGRAMME::bachelor_of_science_in_multimedia">
+  <data key="d0">Programme</data>
+  <data key="d1">Bachelor of Science in Multimedia</data>
+  <data key="d2">BSc in Multimedia</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d4">3 years</data>
+</node>
+<node id="DEPARTMENT::faculty_of_computing">
+  <data key="d0">Department</data>
+  <data key="d1">Faculty of Computing</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::it_business_oriented_modules_along_with_mandatory_industry_placement_during_their_final_year_students">
+  <data key="d0">Requirement</data>
+  <data key="d1">IT-business oriented modules along with mandatory industry placement. During their final year, students</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::includes_mandatory_industry_placement_and_supervised_research_projects_element">
+  <data key="d0">Requirement</data>
+  <data key="d1">Includes mandatory industry placement and supervised research projects element</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="DURATION::4_years">
+  <data key="d0">Duration</data>
+  <data key="d1">4 years</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MA201.3">
+  <data key="d0">Module</data>
+  <data key="d1">Statistics for Computing</data>
+  <data key="d5">MA201.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="CREDIT_VALUE::3_credits">
+  <data key="d0">CreditValue</data>
+  <data key="d1">3 credits</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE201.3">
+  <data key="d0">Module</data>
+  <data key="d1">Systems Analysis and Design</data>
+  <data key="d5">SE201.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE204.3">
+  <data key="d0">Module</data>
+  <data key="d1">Development of Enterprise Applications I</data>
+  <data key="d5">SE204.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS202.3">
+  <data key="d0">Module</data>
+  <data key="d1">Foundations of Information Systems</data>
+  <data key="d5">IS202.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::BS201.3">
+  <data key="d0">Module</data>
+  <data key="d1">Business Studies</data>
+  <data key="d5">BS201.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE202.3">
+  <data key="d0">Module</data>
+  <data key="d1">Introduction to Software Engineering</data>
+  <data key="d5">SE202.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN201.3">
+  <data key="d0">Module</data>
+  <data key="d1">Computer Networks</data>
+  <data key="d5">CN201.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE206.3">
+  <data key="d0">Module</data>
+  <data key="d1">Human Computer Interaction</data>
+  <data key="d5">SE206.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS204.3">
+  <data key="d0">Module</data>
+  <data key="d1">Business Process Management</data>
+  <data key="d5">IS204.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS301.3">
+  <data key="d0">Module</data>
+  <data key="d1">IT Project Management</data>
+  <data key="d5">CS301.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS304.3">
+  <data key="d0">Module</data>
+  <data key="d1">Advanced Database Management Systems</data>
+  <data key="d5">CS304.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE303.3">
+  <data key="d0">Module</data>
+  <data key="d1">Mobile Application Development</data>
+  <data key="d5">SE303.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE305.6">
+  <data key="d0">Module</data>
+  <data key="d1">Internship#</data>
+  <data key="d5">SE305.6</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="CREDIT_VALUE::6_credits">
+  <data key="d0">CreditValue</data>
+  <data key="d1">6 credits</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::internship">
+  <data key="d0">Requirement</data>
+  <data key="d1">Internship#</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE307.3">
+  <data key="d0">Module</data>
+  <data key="d1">Social Issues and Professional Practice</data>
+  <data key="d5">SE307.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS302.3">
+  <data key="d0">Module</data>
+  <data key="d1">IT Audit and Control</data>
+  <data key="d5">IS302.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS301.3">
+  <data key="d0">Module</data>
+  <data key="d1">Enterprise Architecture</data>
+  <data key="d5">IS301.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN302.3">
+  <data key="d0">Module</data>
+  <data key="d1">Wireless Technologies and Network Programming</data>
+  <data key="d5">CN302.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS306.3">
+  <data key="d0">Module</data>
+  <data key="d1">Information Assurance and Security</data>
+  <data key="d5">CS306.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE304.3">
+  <data key="d0">Module</data>
+  <data key="d1">Software Quality Assurance</data>
+  <data key="d5">SE304.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE308.3">
+  <data key="d0">Module</data>
+  <data key="d1">Software Process Management</data>
+  <data key="d5">SE308.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS101.3">
+  <data key="d0">Module</data>
+  <data key="d1">Introduction to Computer Science</data>
+  <data key="d5">CS101.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MA101.3">
+  <data key="d0">Module</data>
+  <data key="d1">Mathematics for Computing</data>
+  <data key="d5">MA101.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS102.3">
+  <data key="d0">Module</data>
+  <data key="d1">Programming in C</data>
+  <data key="d5">CS102.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS103.3">
+  <data key="d0">Module</data>
+  <data key="d1">Professional Development</data>
+  <data key="d5">CS103.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN101.3">
+  <data key="d0">Module</data>
+  <data key="d1">Data Communication and Networks</data>
+  <data key="d5">CN101.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE101.3">
+  <data key="d0">Module</data>
+  <data key="d1">Object Oriented Programming with Java</data>
+  <data key="d5">SE101.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS106.3">
+  <data key="d0">Module</data>
+  <data key="d1">Algorithms and Data Structures</data>
+  <data key="d5">CS106.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS104.3">
+  <data key="d0">Module</data>
+  <data key="d1">Computer Architecture</data>
+  <data key="d5">CS104.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS105.3">
+  <data key="d0">Module</data>
+  <data key="d1">Database Management Systems</data>
+  <data key="d5">CS105.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE102.3">
+  <data key="d0">Module</data>
+  <data key="d1">Web Based Application Development</data>
+  <data key="d5">SE102.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::BS401.3">
+  <data key="d0">Module</data>
+  <data key="d1">Business Policy and Strategy</data>
+  <data key="d5">BS401.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::BS402.3">
+  <data key="d0">Module</data>
+  <data key="d1">Entrepreneurship</data>
+  <data key="d5">BS402.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN402.3">
+  <data key="d0">Module</data>
+  <data key="d1">Enterprise Networks</data>
+  <data key="d5">CN402.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS401.3">
+  <data key="d0">Module</data>
+  <data key="d1">Management Information Systems</data>
+  <data key="d5">IS401.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS405.6">
+  <data key="d0">Module</data>
+  <data key="d1">MIS Special Award Project</data>
+  <data key="d5">IS405.6</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::mis_special_award_project">
+  <data key="d0">Requirement</data>
+  <data key="d1">MIS Special Award Project</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE402.3">
+  <data key="d0">Module</data>
+  <data key="d1">Development of Enterprise Applications II</data>
+  <data key="d5">SE402.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS404.3">
+  <data key="d0">Module</data>
+  <data key="d1">Business Analytics</data>
+  <data key="d5">IS404.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN406.3">
+  <data key="d0">Module</data>
+  <data key="d1">Disaster Recovery and High Availability Techniques</data>
+  <data key="d5">CN406.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS405.3">
+  <data key="d0">Module</data>
+  <data key="d1">Data Warehousing and Data Mining</data>
+  <data key="d5">CS405.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS407.3">
+  <data key="d0">Module</data>
+  <data key="d1">Internet of Things</data>
+  <data key="d5">CS407.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE403.3">
+  <data key="d0">Module</data>
+  <data key="d1">Platform Based Development</data>
+  <data key="d5">SE403.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE404.3">
+  <data key="d0">Module</data>
+  <data key="d1">Agent Based Systems</data>
+  <data key="d5">SE404.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS402.3">
+  <data key="d0">Module</data>
+  <data key="d1">E-Business Application Development</data>
+  <data key="d5">IS402.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::internship_module_does_not_contribute_to_the_gpa_calculation_for_the_determination_of_the_award_classification_but_contributes">
+  <data key="d0">Requirement</data>
+  <data key="d1"># Internship module does not contribute to the GPA calculation for the determination of the Award classification but contributes</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::with_knowledge_and_understanding_of_diverse_subject_domains_and_an_individual_award_project_that_allow">
+  <data key="d0">Requirement</data>
+  <data key="d1">with knowledge and understanding of diverse subject domains and an individual award project that allow</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS201.3">
+  <data key="d0">Module</data>
+  <data key="d1">Operating Systems</data>
+  <data key="d5">CS201.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS203.3">
+  <data key="d0">Module</data>
+  <data key="d1">Algorithms and Complexity</data>
+  <data key="d5">CS203.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE205.3">
+  <data key="d0">Module</data>
+  <data key="d1">Software Architecture</data>
+  <data key="d5">SE205.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::IS201.3">
+  <data key="d0">Module</data>
+  <data key="d1">Business Processes and ERP</data>
+  <data key="d5">IS201.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MA301.3">
+  <data key="d0">Module</data>
+  <data key="d1">Advanced Mathematics for Computing</data>
+  <data key="d5">MA301.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE309.3">
+  <data key="d0">Module</data>
+  <data key="d1">Software Verification and Validation</data>
+  <data key="d5">SE309.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::SE401.6">
+  <data key="d0">Module</data>
+  <data key="d1">SE Honours Award Project</data>
+  <data key="d5">SE401.6</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::se_honours_award_project">
+  <data key="d0">Requirement</data>
+  <data key="d1">SE Honours Award Project</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS403.3">
+  <data key="d0">Module</data>
+  <data key="d1">Artificial Intelligence</data>
+  <data key="d5">CS403.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS408.3">
+  <data key="d0">Module</data>
+  <data key="d1">Embedded Systems</data>
+  <data key="d5">CS408.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS402.3">
+  <data key="d0">Module</data>
+  <data key="d1">Computer Graphics and Visualization</data>
+  <data key="d5">CS402.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS404.3">
+  <data key="d0">Module</data>
+  <data key="d1">Parallel and Distributed Computing</data>
+  <data key="d5">CS404.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::provided_with_knowledge_and_understanding_of_diverse_subject_domains_and_an_individual_award_project">
+  <data key="d0">Requirement</data>
+  <data key="d1">provided with knowledge and understanding of diverse subject domains and an individual award project</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS202.3">
+  <data key="d0">Module</data>
+  <data key="d1">Systems Fundamentals</data>
+  <data key="d5">CS202.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS303.3">
+  <data key="d0">Module</data>
+  <data key="d1">Computational Theory</data>
+  <data key="d5">CS303.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS305.3">
+  <data key="d0">Module</data>
+  <data key="d1">Programming Languages and Compiler Design</data>
+  <data key="d5">CS305.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS302.3">
+  <data key="d0">Module</data>
+  <data key="d1">Cryptography</data>
+  <data key="d5">CS302.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS401.6">
+  <data key="d0">Module</data>
+  <data key="d1">CS Honours Award Project</data>
+  <data key="d5">CS401.6</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::cs_honours_award_project">
+  <data key="d0">Requirement</data>
+  <data key="d1">CS Honours Award Project</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CS406.3">
+  <data key="d0">Module</data>
+  <data key="d1">Bio Informatics</data>
+  <data key="d5">CS406.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::of_diverse_subject_domains_and_an_individual_award_project_that_allow_them_to_showcase_their_learning">
+  <data key="d0">Requirement</data>
+  <data key="d1">of diverse subject domains and an individual award project that allow them to showcase their learning</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN202.3">
+  <data key="d0">Module</data>
+  <data key="d1">Network Management</data>
+  <data key="d5">CN202.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN205.3">
+  <data key="d0">Module</data>
+  <data key="d1">Voice and Video over IP</data>
+  <data key="d5">CN205.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN203.3">
+  <data key="d0">Module</data>
+  <data key="d1">Network Systems Configuration and Administration</data>
+  <data key="d5">CN203.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN204.3">
+  <data key="d0">Module</data>
+  <data key="d1">Network Security</data>
+  <data key="d5">CN204.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN301.3">
+  <data key="d0">Module</data>
+  <data key="d1">Advanced Routing and Switching</data>
+  <data key="d5">CN301.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN303.3">
+  <data key="d0">Module</data>
+  <data key="d1">Service Provider Systems and Networks</data>
+  <data key="d5">CN303.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN401.6">
+  <data key="d0">Module</data>
+  <data key="d1">CN Honours Award Project</data>
+  <data key="d5">CN401.6</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::cn_honours_award_project">
+  <data key="d0">Requirement</data>
+  <data key="d1">CN Honours Award Project</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::CN403.3">
+  <data key="d0">Module</data>
+  <data key="d1">Intrusion Prevention, Detection &amp; Response</data>
+  <data key="d5">CN403.3</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::practice_the_learnt_design_knowledge_through_the_mandatory_90_day_internship_program_in_the_3rd_year">
+  <data key="d0">Requirement</data>
+  <data key="d1">Practice the learnt design knowledge through the mandatory 90-day internship program in the 3rd year</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="DURATION::3_years">
+  <data key="d0">Duration</data>
+  <data key="d1">3 years</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1001">
+  <data key="d0">Module</data>
+  <data key="d1">Concept Development</data>
+  <data key="d5">MM 1001</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1002">
+  <data key="d0">Module</data>
+  <data key="d1">World of Multimedia</data>
+  <data key="d5">MM 1002</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="CREDIT_VALUE::2_credits">
+  <data key="d0">CreditValue</data>
+  <data key="d1">2 credits</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1003">
+  <data key="d0">Module</data>
+  <data key="d1">Computing Fundamentals</data>
+  <data key="d5">MM 1003</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1004">
+  <data key="d0">Module</data>
+  <data key="d1">Drawing</data>
+  <data key="d5">MM 1004</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1005">
+  <data key="d0">Module</data>
+  <data key="d1">Design Principles 1</data>
+  <data key="d5">MM 1005</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1006">
+  <data key="d0">Module</data>
+  <data key="d1">Typography Design</data>
+  <data key="d5">MM 1006</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1007">
+  <data key="d0">Module</data>
+  <data key="d1">Illustration</data>
+  <data key="d5">MM 1007</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1008">
+  <data key="d0">Module</data>
+  <data key="d1">Story Telling and Script Writing</data>
+  <data key="d5">MM 1008</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1009">
+  <data key="d0">Module</data>
+  <data key="d1">Art, Design and society</data>
+  <data key="d5">MM 1009</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1010">
+  <data key="d0">Module</data>
+  <data key="d1">Animation Studies</data>
+  <data key="d5">MM 1010</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1011">
+  <data key="d0">Module</data>
+  <data key="d1">Digital Imaging</data>
+  <data key="d5">MM 1011</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1012">
+  <data key="d0">Module</data>
+  <data key="d1">Multimedia Imaging</data>
+  <data key="d5">MM 1012</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1013">
+  <data key="d0">Module</data>
+  <data key="d1">Photography</data>
+  <data key="d5">MM 1013</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1014">
+  <data key="d0">Module</data>
+  <data key="d1">Cinematography</data>
+  <data key="d5">MM 1014</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1015">
+  <data key="d0">Module</data>
+  <data key="d1">3D Design 1</data>
+  <data key="d5">MM 1015</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1016">
+  <data key="d0">Module</data>
+  <data key="d1">Game Design</data>
+  <data key="d5">MM 1016</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1017">
+  <data key="d0">Module</data>
+  <data key="d1">Video Editing and Production</data>
+  <data key="d5">MM 1017</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1018">
+  <data key="d0">Module</data>
+  <data key="d1">Interactive Design</data>
+  <data key="d5">MM 1018</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1019">
+  <data key="d0">Module</data>
+  <data key="d1">Advertising and Media Art</data>
+  <data key="d5">MM 1019</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1020">
+  <data key="d0">Module</data>
+  <data key="d1">Multimedia Project Management</data>
+  <data key="d5">MM 1020</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1021">
+  <data key="d0">Module</data>
+  <data key="d1">3D Design 2</data>
+  <data key="d5">MM 1021</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1022">
+  <data key="d0">Module</data>
+  <data key="d1">Web Design</data>
+  <data key="d5">MM 1022</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1023">
+  <data key="d0">Module</data>
+  <data key="d1">Design Principles 2</data>
+  <data key="d5">MM 1023</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1024">
+  <data key="d0">Module</data>
+  <data key="d1">Visual Communication</data>
+  <data key="d5">MM 1024</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1025">
+  <data key="d0">Module</data>
+  <data key="d1">Multimedia Production</data>
+  <data key="d5">MM 1025</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1026">
+  <data key="d0">Module</data>
+  <data key="d1">Professional Studies</data>
+  <data key="d5">MM 1026</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1027">
+  <data key="d0">Module</data>
+  <data key="d1">Visual Effects Production</data>
+  <data key="d5">MM 1027</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1028">
+  <data key="d0">Module</data>
+  <data key="d1">Research Methodology</data>
+  <data key="d5">MM 1028</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1029">
+  <data key="d0">Module</data>
+  <data key="d1">Dissertation</data>
+  <data key="d5">MM 1029</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="CREDIT_VALUE::5_credits">
+  <data key="d0">CreditValue</data>
+  <data key="d1">5 credits</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::dissertation">
+  <data key="d0">Requirement</data>
+  <data key="d1">Dissertation</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1030">
+  <data key="d0">Module</data>
+  <data key="d1">Internship#</data>
+  <data key="d5">MM 1030</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="CREDIT_VALUE::4_credits">
+  <data key="d0">CreditValue</data>
+  <data key="d1">4 credits</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1031">
+  <data key="d0">Module</data>
+  <data key="d1">Media Law and Ethics</data>
+  <data key="d5">MM 1031</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1032">
+  <data key="d0">Module</data>
+  <data key="d1">Entrepreneurship</data>
+  <data key="d5">MM 1032</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="MODULE::MM1033">
+  <data key="d0">Module</data>
+  <data key="d1">Final Project</data>
+  <data key="d5">MM 1033</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<node id="REQUIREMENT::final_project">
+  <data key="d0">Requirement</data>
+  <data key="d1">Final Project</data>
+  <data key="d3">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+</node>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="DEPARTMENT::faculty_of_computing">
+  <data key="d6">OFFERED_BY</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">6</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="REQUIREMENT::it_business_oriented_modules_along_with_mandatory_industry_placement_during_their_final_year_students">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">6</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="REQUIREMENT::includes_mandatory_industry_placement_and_supervised_research_projects_element">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">6</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="DURATION::4_years">
+  <data key="d6">HAS_DURATION</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">6</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::MA201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE204.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS202.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::BS201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE202.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CN201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE206.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS204.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS304.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE303.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE305.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="REQUIREMENT::internship">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE307.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CN302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS306.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE304.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE308.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::MA101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS103.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CN101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS106.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS104.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS105.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::BS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::BS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CN402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS405.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="REQUIREMENT::mis_special_award_project">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CN406.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS405.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::CS407.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::SE404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="MODULE::IS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_management_information_systems_special" target="REQUIREMENT::internship_module_does_not_contribute_to_the_gpa_calculation_for_the_determination_of_the_award_classification_but_contributes">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="DEPARTMENT::faculty_of_computing">
+  <data key="d6">OFFERED_BY</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">9</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="REQUIREMENT::with_knowledge_and_understanding_of_diverse_subject_domains_and_an_individual_award_project_that_allow">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">9</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="REQUIREMENT::includes_mandatory_industry_placement_and_supervised_research_projects_element">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">9</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="DURATION::4_years">
+  <data key="d6">HAS_DURATION</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">9</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE202.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::MA201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS203.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CN201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE204.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE205.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE206.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::IS201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::MA301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE304.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE307.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE308.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS306.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE309.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE305.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="REQUIREMENT::internship">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS304.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE303.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::MA101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS103.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CN101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS106.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS104.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS105.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::BS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CN402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::IS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE401.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="REQUIREMENT::se_honours_award_project">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS408.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS405.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::CS407.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::SE404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="MODULE::IS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_software_engineering" target="REQUIREMENT::internship_module_does_not_contribute_to_the_gpa_calculation_for_the_determination_of_the_award_classification_but_contributes">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="DEPARTMENT::faculty_of_computing">
+  <data key="d6">OFFERED_BY</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">12</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="REQUIREMENT::provided_with_knowledge_and_understanding_of_diverse_subject_domains_and_an_individual_award_project">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">12</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="REQUIREMENT::includes_mandatory_industry_placement_and_supervised_research_projects_element">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">12</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="DURATION::4_years">
+  <data key="d6">HAS_DURATION</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">12</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::MA201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE204.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE205.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS202.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE202.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CN201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE206.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS203.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS304.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE303.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE305.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="REQUIREMENT::internship">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE307.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::MA301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS303.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS305.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CN302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS306.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE308.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::MA101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS103.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CN101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS106.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS104.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS105.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::BS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::BS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS408.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS405.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS407.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::SE404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS401.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="REQUIREMENT::cs_honours_award_project">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="MODULE::CS406.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_science" target="REQUIREMENT::internship_module_does_not_contribute_to_the_gpa_calculation_for_the_determination_of_the_award_classification_but_contributes">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="DEPARTMENT::faculty_of_computing">
+  <data key="d6">OFFERED_BY</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">15</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="REQUIREMENT::of_diverse_subject_domains_and_an_individual_award_project_that_allow_them_to_showcase_their_learning">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">15</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="REQUIREMENT::includes_mandatory_industry_placement_and_supervised_research_projects_element">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">15</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="DURATION::4_years">
+  <data key="d6">HAS_DURATION</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">15</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::MA201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE204.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN202.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN205.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE206.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS201.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN203.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN204.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE305.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="REQUIREMENT::internship">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::IS301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::MA301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN301.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN303.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS306.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::IS302.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE307.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::MA101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS103.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE101.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS106.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS104.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS105.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE102.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::BS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::BS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::IS401.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN406.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS408.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS404.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS405.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CS407.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::SE403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::IS402.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Elective</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN401.6">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="REQUIREMENT::cn_honours_award_project">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="MODULE::CN403.3">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_honours_in_computer_networks" target="REQUIREMENT::internship_module_does_not_contribute_to_the_gpa_calculation_for_the_determination_of_the_award_classification_but_contributes">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="DEPARTMENT::faculty_of_computing">
+  <data key="d6">OFFERED_BY</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">5</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="REQUIREMENT::practice_the_learnt_design_knowledge_through_the_mandatory_90_day_internship_program_in_the_3rd_year">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">18</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="DURATION::3_years">
+  <data key="d6">HAS_DURATION</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">18</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1001">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1002">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1003">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1004">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1005">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1006">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1007">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1008">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1009">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1010">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1011">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1012">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1013">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1014">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1015">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1016">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1017">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1018">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1019">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1020">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1021">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1022">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1023">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1024">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1025">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1026">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1027">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1028">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1029">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">5</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="REQUIREMENT::dissertation">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1030">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">4</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="REQUIREMENT::internship">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1031">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">2</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1032">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">3</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="MODULE::MM1033">
+  <data key="d6">OFFERS</data>
+  <data key="d10">Core</data>
+  <data key="d11">6</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="PROGRAMME::bachelor_of_science_in_multimedia" target="REQUIREMENT::final_project">
+  <data key="d6">HAS_REQUIREMENT</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MA201.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE201.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE204.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::IS202.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::BS201.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE202.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CN201.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE206.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::IS204.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS301.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS304.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE303.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE305.6" target="CREDIT_VALUE::6_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE307.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::IS302.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::IS301.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CN302.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS306.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE304.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE308.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS101.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::MA101.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS102.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS103.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CN101.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE101.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS106.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS104.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::CS105.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::SE102.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">7</data>
+</edge>
+<edge source="MODULE::BS401.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::BS402.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::CN402.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::IS401.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::IS405.6" target="CREDIT_VALUE::6_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::SE402.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::IS404.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::CN406.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::CS405.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::CS407.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::SE403.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::SE404.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::IS402.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">8</data>
+</edge>
+<edge source="MODULE::CS201.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="MODULE::CS203.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="MODULE::SE205.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="MODULE::IS201.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="MODULE::MA301.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="MODULE::SE309.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">10</data>
+</edge>
+<edge source="MODULE::SE401.6" target="CREDIT_VALUE::6_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="MODULE::CS403.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="MODULE::CS408.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="MODULE::CS402.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="MODULE::CS404.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">11</data>
+</edge>
+<edge source="MODULE::CS202.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="MODULE::CS303.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="MODULE::CS305.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="MODULE::CS302.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">13</data>
+</edge>
+<edge source="MODULE::CS401.6" target="CREDIT_VALUE::6_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="MODULE::CS406.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">14</data>
+</edge>
+<edge source="MODULE::CN202.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="MODULE::CN205.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="MODULE::CN203.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="MODULE::CN204.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="MODULE::CN301.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="MODULE::CN303.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">16</data>
+</edge>
+<edge source="MODULE::CN401.6" target="CREDIT_VALUE::6_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="MODULE::CN403.3" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">17</data>
+</edge>
+<edge source="MODULE::MM1001" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1002" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1003" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1004" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1005" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1006" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1007" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1008" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1009" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1010" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1011" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1012" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1013" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1014" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1015" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1016" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1017" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1018" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1019" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1020" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1021" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1022" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1023" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1024" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1025" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1026" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1027" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1028" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1029" target="CREDIT_VALUE::5_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1030" target="CREDIT_VALUE::4_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1031" target="CREDIT_VALUE::2_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1032" target="CREDIT_VALUE::3_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+<edge source="MODULE::MM1033" target="CREDIT_VALUE::6_credits">
+  <data key="d6">HAS_CREDITS</data>
+  <data key="d7">e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3</data>
+  <data key="d8">COMPUTING_AWARD_HANDBOOK_MOHE__2_.pdf</data>
+  <data key="d9">19</data>
+</edge>
+</graph></graphml>

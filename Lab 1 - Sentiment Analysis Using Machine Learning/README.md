@@ -46,6 +46,8 @@ The notebook checks for missing values and duplicates, removes missing rows and 
 
 **Files and Evidence:** `Screenshots/Traditional ML/1.1 - Dataset Loading.png`
 
+![Dataset loading](Screenshots/Traditional%20ML/1.1%20-%20Dataset%20Loading.png)
+
 ### 2. Preprocess the text
 
 The cleaning function lowercases the reviews, removes punctuation and other non-word characters, collapses repeated whitespace, and trims the result. It stores the cleaned text in `clean_text` and displays it alongside the original text.
@@ -63,6 +65,8 @@ display(df[["text", "clean_text"]].head())
 
 **Files and Evidence:** `Screenshots/Traditional ML/2.1 - Data Preprocessing.png`
 
+![Text preprocessing](Screenshots/Traditional%20ML/2.1%20-%20Data%20Preprocessing.png)
+
 ### 3. Explore the text data
 
 The notebook prints one positive and one negative example, then counts the most frequent words in the cleaned positive and negative reviews separately. Common words such as “the”, “and”, “a”, and “is” occur often in both classes, so frequency alone does not determine sentiment.
@@ -77,6 +81,8 @@ Dataset shape after duplicates: (2731, 2)
 ```
 
 **Files and Evidence:** `Screenshots/Traditional ML/3 - Explore text data.png`
+
+![Text exploration](Screenshots/Traditional%20ML/3%20-%20Explore%20text%20data.png)
 
 ### 4. Split the dataset
 
@@ -96,6 +102,8 @@ The split contains **2,184 training examples** and **547 test examples**.
 
 **Files and Evidence:** `Screenshots/Traditional ML/4,5 - Split the dataset & Create stopword List.png`
 
+![Dataset split and stop-word list](Screenshots/Traditional%20ML/4%2C5%20-%20Split%20the%20dataset%20%26%20Create%20stopword%20List.png)
+
 ### 5. Create a Bag-of-Words representation
 
 The primary feature representation is BOW using scikit-learn's `CountVectorizer`. It converts reviews to numeric token-count features and uses unigrams and bigrams (`ngram_range=(1, 2)`). The notebook creates a custom list from scikit-learn's English stop words while keeping negations such as `not`, `no`, `nor`, and `never`.
@@ -114,6 +122,8 @@ vectorizer = CountVectorizer(
 ```
 
 **Files and Evidence:** `Screenshots/Traditional ML/6.1 - Compare BOW and TF-IDF.png`
+
+![BOW and TF-IDF comparison](Screenshots/Traditional%20ML/6.1%20-%20Compare%20BOW%20and%20TF-IDF.png)
 
 ### 6. Train traditional ML models
 
@@ -143,6 +153,10 @@ y_pred = pipeline.predict(X_test)
 - `Screenshots/Traditional ML/7 - Create Multiple ML Pipelines.png`
 - `Screenshots/Traditional ML/8 - Train & Evaluate model performance.png`
 
+![Traditional ML pipelines](Screenshots/Traditional%20ML/7%20-%20Create%20Multiple%20ML%20Pipelines.png)
+
+![Traditional ML model training](Screenshots/Traditional%20ML/8%20-%20Train%20%26%20Evaluate%20model%20performance.png)
+
 ### 7. Evaluate model performance
 
 The notebook evaluates the five classifiers on the held-out test set using accuracy, precision, recall, and F1 score. Positive sentiment (`1`) is the positive class.
@@ -162,6 +176,10 @@ Multinomial Naive Bayes has the highest F1 score (**0.8093**) and is selected as
 - `Screenshots/Traditional ML/9 - Compare Multiple ML Models.png`
 - `Screenshots/Traditional ML/10 - Find the Best Model.png`
 
+![Traditional ML model comparison](Screenshots/Traditional%20ML/9%20-%20Compare%20Multiple%20ML%20Models.png)
+
+![Best Traditional ML model](Screenshots/Traditional%20ML/10%20-%20Find%20the%20Best%20Model.png)
+
 ### 8. Test the model with new sentences
 
 The selected model predicts sentiment for four example reviews not included in the held-out test metrics:
@@ -176,6 +194,8 @@ The selected model predicts sentiment for four example reviews not included in t
 These predictions demonstrate inference on new text. They are not included in the reported test-set scores.
 
 **Files and Evidence:** `Screenshots/Traditional ML/13 - Test the Best Model with New Sentences.png`
+
+![Predictions for new review sentences](Screenshots/Traditional%20ML/13%20-%20Test%20the%20Best%20Model%20with%20New%20Sentences.png)
 
 ### Deep Learning
 
@@ -208,6 +228,8 @@ The CNN + LSTM model uses the Adam optimizer and binary cross-entropy loss. It t
 The notebook searches classification thresholds from 0.30 to 0.70 using validation predictions, selecting the threshold with the best validation accuracy. It then applies that threshold to test predictions. This separates threshold selection from final test evaluation.
 
 **Files and Evidence:** `Screenshots/Deep Learning/4.1 - Train the CNN + LSTM Hybrid Model.png`
+
+![CNN and LSTM architecture and training](Screenshots/Deep%20Learning/4.1%20-%20Train%20the%20CNN%20%2B%20LSTM%20Hybrid%20Model.png)
 
 ### Repository files and running the practical
 
@@ -275,6 +297,10 @@ The CNN + LSTM class report on the 410 test examples was:
 
 - `Screenshots/Deep Learning/6 - Model comparison.png`
 - `Screenshots/Deep Learning/7 - Best model.png`
+
+![Deep Learning model comparison](Screenshots/Deep%20Learning/6%20-%20Model%20comparison.png)
+
+![Best Deep Learning model](Screenshots/Deep%20Learning/7%20-%20Best%20model.png)
 
 The Deep Learning notebook also contains a confusion matrix, training/validation accuracy and loss plots, ROC curve, precision-recall curve, and prediction-probability distribution for CNN + LSTM. Further screenshots are available in `Screenshots/Deep Learning/`.
 

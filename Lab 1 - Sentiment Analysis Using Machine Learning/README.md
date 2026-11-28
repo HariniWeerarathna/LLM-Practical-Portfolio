@@ -1,69 +1,133 @@
-# Lab 1: Sentiment Analysis Using Machine Learning
+# Laboratory Session 1: Sentiment Analysis Using Machine Learning
 
-This lab was my first practical NLP project. I implemented the lab sheet's traditional machine-learning workflow, then explored neural-network models in a separate deep-learning extension. Both notebooks use the same UCI source corpus and remove its 17 duplicate records, but their feature pipelines and evaluation splits differ, so their scores are not a controlled, direct comparison.
+## Laboratory Session
 
-## 1. What I did
+**Laboratory number:** 1  
+**Title:** Sentiment Analysis Using Machine Learning
 
-The lab-sheet objective was to practice basic NLP tasks. Its topic mentions text preprocessing, TF-IDF, and machine learning, while task 5 specifically asks for a bag-of-words (BOW) representation.
+## Objective
 
-I worked with a labelled review dataset containing sentences from three sources:
+The main objective of this practical was to build and evaluate a traditional machine-learning sentiment classifier by following the lab sheet: load labelled review data, preprocess and explore the text, create a Bag-of-Words (BOW) representation, train classifiers, evaluate their performance, and test the selected model on new sentences.
 
-- Amazon product reviews
-- IMDb movie reviews
-- Yelp restaurant reviews
+A separate deep-learning notebook extends the practical with sequence-based neural models. It is documented as an additional experiment, while the Traditional ML notebook remains the main implementation of the lab-sheet tasks.
 
-The project was implemented in two separate notebooks:
+## Tasks and Implementation
 
-1. `Sentiment Analysis - Traditional ML.ipynb`
-2. `Sentiment Analysis - Deep Learning.ipynb`
+### Dataset
 
-Both notebooks use the same three source files and remove the 17 duplicate rows. The traditional notebook uses a stratified train/test split, while the additional deep-learning notebook uses separate training, validation, and test sets.
+The notebooks combine three tab-separated datasets of short reviews:
 
-## 2. Dataset and problem definition
+- `amazon_cells_labelled.txt` — Amazon product reviews
+- `imdb_labelled.txt` — IMDb movie reviews
+- `yelp_labelled.txt` — Yelp restaurant reviews
 
-The dataset provides short review sentences labelled as:
+Each row contains a sentence and a label: `1` for positive sentiment and `0` for negative sentiment. The combined data has 2,748 rows. After checking for missing values and removing 17 duplicate rows, the cleaned dataset contains **2,731 reviews**: **1,376 positive** and **1,355 negative**.
 
-- 1 = positive
-- 0 = negative
+The source files and dataset notes are in [`sentiment+labelled+sentences/`](./sentiment%2Blabelled%2Bsentences/).
 
-The source text files are:
+### Traditional ML
 
-- `amazon_cells_labelled.txt`
-- `imdb_labelled.txt`
-- `yelp_labelled.txt`
+Main implementation: [`notebooks/Sentiment Analysis - Traditional ML.ipynb`](./notebooks/Sentiment%20Analysis%20-%20Traditional%20ML.ipynb).
 
-Both notebooks combine the three source files into one DataFrame, initially containing 2,748 records. They check for missing text/labels and find 17 duplicate rows; both remove those duplicates, resulting in 2,731 records. The cleaned dataset has 1,376 positive and 1,355 negative labels.
+#### 1. Download and load the dataset
 
-### Dataset preparation differences
+The notebook loads the three tab-separated files with pandas, names the columns `text` and `label`, and combines the DataFrames.
 
-The traditional ML notebook makes an 80/20 stratified split of the 2,731 cleaned rows: 2,184 training and 547 test records. The deep-learning notebook makes a separate stratified split: 1,911 training, 410 validation, and 410 test records. Both splits use `random_state=42`, but the test sets are not the same examples or the same size, so the results should not be read as a strict head-to-head benchmark.
+```python
+dataframes = []
+for file in file_paths:
+    df = pd.read_csv(file, sep="\t", header=None, names=["text", "label"])
+    dataframes.append(df)
 
-The dataset is available from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences).
+df = pd.concat(dataframes, ignore_index=True)
+```
 
-The original dataset was created for the paper:
+The notebook checks for missing values and duplicates, removes missing rows and duplicates, and resets the index.
 
-> Kotzias, D., Denil, M., De Freitas, N., and Smyth, P. (2015). From Group to Individual Labels using Deep Features.
+**Files and evidence:** notebook code and outputs; screenshot `Screenshots/Traditional ML/1.1 - Dataset Loading.png`.
 
-The detailed source notes are in `sentiment+labelled+sentences/sentiment labelled sentences/readme.txt`.
+![Traditional ML task 1: loading and combining the dataset](Screenshots/Traditional%20ML/1.1%20-%20Dataset%20Loading.png)
 
-## 3. Traditional machine learning implementation
+#### 2. Preprocess the text
 
-The traditional ML notebook was built using scikit-learn. The workflow was:
+The cleaning function lowercases the reviews, removes punctuation and other non-word characters, collapses repeated whitespace, and trims the result. It stores the cleaned text in `clean_text` and displays it alongside the original text.
 
-- load all three text files
-- concatenate them into a single review dataset
-- inspect null values and duplicate rows, then remove missing records and the 17 duplicates
-- create a `clean_text` column by lowercasing, removing punctuation/non-word characters, and normalizing whitespace
-- display the original `text` and cleaned `clean_text` columns side by side
-- inspect positive/negative examples and frequent words for each label
-- make an 80/20 stratified train/test split with `random_state=42`: 2,184 training rows and 547 test rows
-- remove stop words while preserving important sentiment words like `not`, `no`, and `never`
-- convert text into features using `CountVectorizer`
-- train multiple models in pipelines
+```python
+def clean_text(text):
+    text = text.lower()
+    text = re.sub(r"[^\w\s]", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
 
-### Models used
+df["clean_text"] = df["text"].apply(clean_text)
+display(df[["text", "clean_text"]].head())
+```
 
-I compared five classical classifiers:
+**Files and evidence:** notebook code and original/cleaned text output; screenshot `Screenshots/Traditional ML/2.1 - Data Preprocessing.png`.
+
+![Traditional ML task 2: preprocessing and comparing original with clean text](Screenshots/Traditional%20ML/2.1%20-%20Data%20Preprocessing.png)
+
+#### 3. Explore the text data
+
+The notebook prints one positive and one negative example, then counts the most frequent words in the cleaned positive and negative reviews separately. Common words such as “the”, “and”, “a”, and “is” occur often in both classes, so frequency alone does not determine sentiment.
+
+The saved dataset checks show 17 duplicates before removal and the following cleaned label distribution:
+
+```text
+Dataset shape after duplicates: (2731, 2)
+
+1    1376
+0    1355
+```
+
+**Files and evidence:** notebook code, sentiment examples, word-frequency outputs, and label distribution; screenshot `Screenshots/Traditional ML/3 - Explore text data.png`.
+
+![Traditional ML task 3: positive and negative examples and frequent words](Screenshots/Traditional%20ML/3%20-%20Explore%20text%20data.png)
+
+#### 4. Split the dataset
+
+The Traditional ML notebook uses a stratified 80/20 train-test split with `random_state=42`. Stratification keeps the class proportions similar between the training and test sets.
+
+```python
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
+)
+```
+
+The split contains **2,184 training examples** and **547 test examples**.
+
+**Files and evidence:** notebook split code and printed subset sizes; screenshot `Screenshots/Traditional ML/4,5 - Split the dataset & Create stopword List.png`.
+
+![Traditional ML task 4: stratified train-test split](Screenshots/Traditional%20ML/4%2C5%20-%20Split%20the%20dataset%20%26%20Create%20stopword%20List.png)
+
+#### 5. Create a Bag-of-Words representation
+
+The primary feature representation is BOW using scikit-learn's `CountVectorizer`. It converts reviews to numeric token-count features and uses unigrams and bigrams (`ngram_range=(1, 2)`). The notebook creates a custom list from scikit-learn's English stop words while keeping negations such as `not`, `no`, `nor`, and `never`.
+
+The notebook also runs a secondary BOW-versus-TF-IDF representation comparison with Multinomial Naive Bayes.
+
+```python
+custom_stopwords = list(
+    set(ENGLISH_STOP_WORDS) - {"not", "no", "nor", "never"}
+)
+
+vectorizer = CountVectorizer(
+    stop_words=custom_stopwords,
+    ngram_range=(1, 2)
+)
+```
+
+**Files and evidence:** notebook feature-extraction code; screenshot `Screenshots/Traditional ML/6.1 - Compare BOW and TF-IDF.png`.
+
+![Traditional ML task 5: BOW and TF-IDF comparison setup](Screenshots/Traditional%20ML/6.1%20-%20Compare%20BOW%20and%20TF-IDF.png)
+
+#### 6. Train traditional ML models
+
+The notebook puts vectorization and classification into scikit-learn pipelines. It trains five classifiers on the same training split and BOW feature setup:
 
 - Logistic Regression
 - Multinomial Naive Bayes
@@ -71,190 +135,192 @@ I compared five classical classifiers:
 - Linear SVM
 - SGD Classifier
 
-### Feature engineering
+```python
+pipeline = Pipeline([
+    ("vectorizer", CountVectorizer(
+        stop_words=custom_stopwords,
+        ngram_range=(1, 2)
+    )),
+    ("classifier", model)
+])
 
-The task list in the lab sheet asks for a BOW representation, and the notebook uses `CountVectorizer` with a custom stop-word list and `ngram_range=(1, 2)` to capture individual words and word pairs. It does not use `TfidfVectorizer`; TF-IDF appears in the lab-sheet topic description, but was not implemented in the notebook.
+pipeline.fit(X_train, y_train)
+y_pred = pipeline.predict(X_test)
+```
 
-### Evaluation setup
+**Files and evidence:** notebook pipeline and training code; screenshots `Screenshots/Traditional ML/7 - Create Multiple ML Pipelines.png` and `Screenshots/Traditional ML/8 - Train & Evaluate model performance.png`.
 
-All five model pipelines are evaluated against the same held-out test split using:
+![Traditional ML task 6: creating the model pipelines](Screenshots/Traditional%20ML/7%20-%20Create%20Multiple%20ML%20Pipelines.png)
 
-- Accuracy
-- Precision
-- Recall
-- F1 score
+![Traditional ML task 6: training classifiers](Screenshots/Traditional%20ML/8%20-%20Train%20%26%20Evaluate%20model%20performance.png)
 
-The notebook trained each pipeline and compared the results in a DataFrame.
+#### 7. Evaluate model performance
 
-### Traditional ML results
-
-The notebook selects its best model by F1 score:
-
-- Model selected by F1: Multinomial Naive Bayes
-- Accuracy: 80.44%
-- Precision: 79.65%
-- Recall: 82.25%
-- F1 score: 80.93% (0.8093)
-
-The complete comparison, sorted by F1 score, was:
+The notebook evaluates the five classifiers on the held-out test set using accuracy, precision, recall, and F1 score. Positive sentiment (`1`) is the positive class.
 
 | Model | Accuracy | Precision | Recall | F1 Score |
 |---|---:|---:|---:|---:|
-| Multinomial Naive Bayes | 80.44% | 79.65% | 82.25% | 80.93% |
-| Logistic Regression | 80.62% | 81.48% | 79.71% | 80.59% |
+| Multinomial Naive Bayes | 80.44% | 79.65% | 82.25% | **80.93%** |
+| Logistic Regression | **80.62%** | 81.48% | 79.71% | 80.59% |
 | Complement Naive Bayes | 79.89% | 80.29% | 79.71% | 80.00% |
 | SGD Classifier | 79.34% | 81.23% | 76.81% | 78.96% |
 | Linear SVM | 78.43% | 77.82% | 80.07% | 78.93% |
 
-Multinomial Naive Bayes was selected as the best model by F1 score (80.93%), while Logistic Regression had the highest accuracy (80.62%). Precision, recall, and F1 use positive sentiment (label `1`) as the positive class.
+Multinomial Naive Bayes has the highest F1 score (**0.8093**) and is selected as the best model by F1. Logistic Regression has the highest accuracy (**80.62%**).
 
-### Testing with new sentences
+**Files and evidence:** notebook metric table and best-model output; screenshots `Screenshots/Traditional ML/9 - Compare Multiple ML Models.png` and `Screenshots/Traditional ML/10 - Find the Best Model.png`.
 
-After selecting the model by F1, I tested it on four new review sentences that were not in the dataset. It predicted positive for “The battery life is amazing and the screen is beautiful” and “The product works perfectly and I am very happy”, and negative for “Worst food I have ever tasted, absolutely disgusting” and “The service was terrible and the product stopped working”. This demonstrates predictions on unseen text; these examples are not part of the held-out test metrics.
+![Traditional ML task 7: classifier metrics](Screenshots/Traditional%20ML/9%20-%20Compare%20Multiple%20ML%20Models.png)
 
-## 4. Deep learning implementation
+![Traditional ML task 7: best model selected by F1 score](Screenshots/Traditional%20ML/10%20-%20Find%20the%20Best%20Model.png)
 
-The deep learning notebook was built with TensorFlow and Keras. It represents reviews as token sequences and learns word embeddings, rather than using the count-based feature representation in the traditional notebook.
+#### 8. Test the model with new sentences
 
-### Workflow used
+The selected model predicts sentiment for four example reviews not included in the held-out test metrics:
 
-The implementation included:
+| Example | Prediction |
+|---|---|
+| “The battery life is amazing and the screen is beautiful.” | Positive |
+| “Worst food I have ever tasted, absolutely disgusting.” | Negative |
+| “The product works perfectly and I am very happy.” | Positive |
+| “The service was terrible and the product stopped working.” | Negative |
 
-- reading and combining all review files
-- dropping rows with missing text/labels and removing 17 duplicate rows (2,748 rows down to 2,731)
-- making a stratified split with `random_state=42`: 15% test first, then 17.65% of the remaining data for validation, giving 1,911 training, 410 validation, and 410 test records
-- tokenizing text into integer sequences
-- padding sequences to a fixed length
-- training several recurrent and hybrid neural networks
+These predictions demonstrate inference on new text; they are not included in the reported test-set scores.
 
-The tokenizer is fitted on the training text, and then used to transform the validation and test text. This keeps those held-out texts out of tokenizer fitting.
+**Files and evidence:** notebook prediction code and output; screenshot `Screenshots/Traditional ML/13 - Test the Best Model with New Sentences.png`.
 
-### Models I compared
+![Traditional ML task 8: predictions for new review sentences](Screenshots/Traditional%20ML/13%20-%20Test%20the%20Best%20Model%20with%20New%20Sentences.png)
 
-The notebook tested the following deep learning architectures:
+### Deep Learning
 
-- Bidirectional LSTM
-- GRU
-- Bidirectional GRU
-- CNN + LSTM
-- CNN + GRU
+Notebook: [`notebooks/Sentiment Analysis - Deep Learning.ipynb`](./notebooks/Sentiment%20Analysis%20-%20Deep%20Learning.ipynb). This is an extension to the required Traditional ML workflow.
 
-These models were trained with Keras using:
+#### Sequence preparation
 
-- `Embedding` layer
-- recurrent layers (`LSTM`, `GRU`, `Bidirectional` variants)
-- convolutional feature extraction in the hybrid models
-- dense output layer with `sigmoid` activation for binary classification
+The deep-learning notebook uses the same cleaned 2,731 reviews but a different stratified split: **1,911 training**, **410 validation**, and **410 test** examples. The validation set is used for model training decisions; the test set is held out for final evaluation.
 
-### Training setup
+A Keras `Tokenizer` is fitted on training text only, so validation and test text do not influence tokenizer fitting. It uses an out-of-vocabulary token (`<OOV>`) and a 10,000-word limit. The resulting vocabulary has 4,467 entries. Reviews are mapped to integer token sequences and post-padded or truncated to 100 tokens. The model input is therefore a fixed-length sequence rather than a sparse word-count vector.
 
-The notebook used:
+#### Neural network architectures
 
-- early stopping to prevent overfitting
-- learning-rate reduction when validation loss stopped improving
-- threshold tuning on validation data for classification decisions
-- classification metrics such as precision, recall, F1, and accuracy
+Each model starts with a learned 128-dimensional embedding and ends with a sigmoid output for the binary label. The notebook compares:
 
-The notebook reports binary precision, recall, and F1 with positive sentiment (label `1`) as the positive class. It also produces class-specific classification reports and evaluation plots for the CNN + LSTM model.
+| Architecture | Explanation |
+|---|---|
+| Bidirectional LSTM | Uses LSTM gates to preserve useful sequence context and processes the sequence in both directions. |
+| GRU | Uses gated recurrent units to learn sequence context with a simpler recurrent structure than an LSTM. |
+| Bidirectional GRU | Processes context in both directions using GRU units. |
+| CNN + LSTM | Combines local phrase features from a convolution with sequential context from an LSTM. |
+| CNN + GRU | Combines local phrase features from a convolution with sequential context from a GRU. |
 
-## 5. Deep learning results
+For CNN + LSTM, a 1D convolution with 128 filters and kernel size 3 feeds a global max-pooling layer, while a parallel 64-unit LSTM processes the embeddings. The two outputs are concatenated, passed through a 32-unit ReLU dense layer with 0.3 dropout, and classified by the sigmoid output. CNN + GRU uses the same hybrid structure with a GRU sequence branch.
 
-The best-performing deep learning model in the saved output was:
+#### Training and threshold selection
 
-- Model: CNN + LSTM
-- Accuracy: 83.66%
-- Precision: 80.97%
-- Recall: 88.41%
-- F1 score: 84.53%
+The CNN + LSTM model uses the Adam optimizer and binary cross-entropy loss. It trains for up to 15 epochs with batch size 32 and validation data. Early stopping monitors validation loss, stops when improvement stalls, and restores the best weights. `ReduceLROnPlateau` lowers the learning rate when validation loss plateaus.
 
-The full model comparison from the notebook output was:
+The notebook searches classification thresholds from 0.30 to 0.70 using validation predictions, selecting the threshold with the best validation accuracy. It then applies that threshold to test predictions. This separates threshold selection from final test evaluation.
+
+**Files and evidence:** notebook architecture/training output; screenshot `Screenshots/Deep Learning/4.1 - Train the CNN + LSTM Hybrid Model.png`.
+
+![Deep Learning evidence: CNN + LSTM architecture and training](Screenshots/Deep%20Learning/4.1%20-%20Train%20the%20CNN%20%2B%20LSTM%20Hybrid%20Model.png)
+
+### Repository files and running the practical
+
+```text
+Lab 1 - Sentiment Analysis Using Machine Learning/
+├── README.md
+├── notebooks/
+│   ├── Sentiment Analysis - Traditional ML.ipynb
+│   └── Sentiment Analysis - Deep Learning.ipynb
+├── Screenshots/
+│   ├── Traditional ML/
+│   └── Deep Learning/
+└── sentiment+labelled+sentences/
+    └── sentiment labelled sentences/
+```
+
+Install the libraries used by the notebooks, then launch Jupyter from the Lab 1 folder so the relative dataset paths resolve:
+
+```bash
+pip install pandas numpy scikit-learn matplotlib seaborn tensorflow jupyter
+jupyter notebook
+```
+
+Run the Traditional ML notebook for the lab-sheet activity. Run the Deep Learning notebook separately for the neural-network extension. The Deep Learning notebook uses Windows-style separators in its dataset paths; adjust them when running on a non-Windows system.
+
+## Results and Evidence
+
+### Traditional ML results
+
+The table in Task 7 summarizes the saved evaluation for the Traditional ML experiment. Multinomial Naive Bayes was selected by F1 score (80.93%); Logistic Regression had the highest accuracy (80.62%). The screenshot evidence for each lab-sheet task is embedded in the corresponding task above, and the complete code and outputs are in the Traditional ML notebook.
+
+The notebook also checks the selected pipeline's feature vocabulary: after stop-word removal it contains **14,432 features**. Common words such as `the`, `and`, `is`, and `a` are absent, while terms such as `good`, `terrible`, and `not` remain.
+
+The primary Traditional ML data results are:
+
+| Check | Result |
+|---|---:|
+| Combined rows before duplicate removal | 2,748 |
+| Duplicate rows removed | 17 |
+| Cleaned rows | 2,731 |
+| Positive / negative labels | 1,376 / 1,355 |
+| Training / test rows | 2,184 / 547 |
+| Features after stop-word removal | 14,432 |
+
+### Deep-learning results
+
+CNN + LSTM achieved the highest F1 score among the neural models in the saved run:
 
 | Model | Accuracy | Precision | Recall | F1 Score |
 |---|---:|---:|---:|---:|
-| CNN + LSTM | 83.66% | 80.97% | 88.41% | 84.53% |
+| CNN + LSTM | **83.66%** | 80.97% | **88.41%** | **84.53%** |
 | Bidirectional LSTM | 82.68% | 81.19% | 85.51% | 83.29% |
 | CNN + GRU | 82.93% | 83.09% | 83.09% | 83.09% |
 | GRU | 80.98% | 84.13% | 76.81% | 80.30% |
 | Bidirectional GRU | 80.24% | 81.50% | 78.74% | 80.10% |
 
-Among the deep-learning models tested, CNN + LSTM achieved the highest F1 score (84.53%) and recall (88.41%). The 88.41% recall is for positive reviews (label `1`); it does not mean that recall was equally high for both sentiment classes. In this model, convolution/max-pooling features and LSTM sequence features are processed in parallel and then combined. The classification report should be considered alongside the aggregate metrics when assessing both classes.
+The CNN + LSTM class report on the 410 test examples was:
 
-## 6. What I learned
+| Sentiment | Precision | Recall | F1 Score | Support |
+|---|---:|---:|---:|---:|
+| Negative | 87% | 79% | 83% | 203 |
+| Positive | 81% | 88% | 85% | 207 |
 
-This lab taught me several important lessons about NLP and sentiment analysis:
+Selected Deep Learning evidence:
 
-- Traditional ML methods can work very well on short text tasks when the feature representation is strong.
-- Naive Bayes models are simple and competitive for text classification.
-- Sequence-based models provide a way to use word order and learned embeddings in addition to the count-based features used by the traditional pipeline.
-- Even a modest dataset can be used to explore multiple model families, but consistent data preparation and evaluation splits are needed for a fair comparison.
-- Model choice mattered within these particular runs: CNN + LSTM had the highest F1 score among the tested neural models.
-- Evaluation should not rely on one metric alone; precision, recall, and F1 provide a better picture than accuracy by itself.
+- `Screenshots/Deep Learning/6 - Model comparison.png` — comparison table for the five architectures.
+- `Screenshots/Deep Learning/7 - Best model.png` — CNN + LSTM metrics and F1-based selection.
 
-I also learned that preprocessing and evaluation setup need to be recorded carefully. Although both notebooks use the same cleaned records, their feature pipelines and data splits differ, so the results do not isolate the effect of model architecture alone.
+![Deep Learning results: comparison of neural architectures](Screenshots/Deep%20Learning/6%20-%20Model%20comparison.png)
 
-## 7. Final comparison
+![Deep Learning results: CNN + LSTM selected by F1 score](Screenshots/Deep%20Learning/7%20-%20Best%20model.png)
 
-The table below summarizes the best saved result within each notebook's own experiment:
+The Deep Learning notebook also contains a confusion matrix, training/validation accuracy and loss plots, ROC curve, precision-recall curve, and prediction-probability distribution for CNN + LSTM. Further screenshots are available in `Screenshots/Deep Learning/`.
 
-| Approach | Best Model | Accuracy | F1 Score |
-|---|---|---:|---:|
-| Traditional ML | Multinomial Naive Bayes | 80.44% | 80.93% |
-| Additional deep learning | CNN + LSTM | 83.66% | 84.53% |
+## Observations
 
-The CNN + LSTM model achieved the highest F1 score (84.53%) among the models tested in the additional deep-learning experiment, while Multinomial Naive Bayes achieved the highest F1 score (80.93%) in the traditional machine-learning experiment.
+- The Traditional ML notebook directly implements the lab-sheet tasks. BOW with unigrams and bigrams is its primary feature representation; TF-IDF is an additional comparison.
+- The cleaned dataset is almost balanced, with 1,376 positive and 1,355 negative reviews.
+- Multinomial Naive Bayes has the best F1 score among the traditional classifiers, while Logistic Regression has the highest accuracy. Choosing a model using only accuracy would miss this difference.
+- Preserving negation terms such as `not` is important because negation can reverse sentiment.
+- In the deep-learning test report, positive recall is 88%, while negative recall is 79%; the model is not equally strong on both classes.
+- The deep-learning F1 score is higher in this saved run, but its sequence representation and train/validation/test split differ from the Traditional ML experiment. The scores should not be treated as a controlled head-to-head comparison.
+- The small labelled dataset and variation in evaluation setup are important limitations when interpreting performance.
 
-Although the deep-learning experiment produced numerically higher accuracy and F1 scores, these results should not be interpreted as a strictly controlled comparison. Both notebooks remove the same 17 duplicates and use 2,731 records, but they use different feature pipelines and evaluation splits: traditional ML uses 2,184 training and 547 test records, while deep learning uses 1,911 training, 410 validation, and 410 test records. The test sets are different. The results describe performance within each experiment; they do not prove that one approach is universally superior.
+## Learning Outcomes
 
-## 8. Files in this lab
+Through this laboratory, I learned how to:
 
-- `Lab1.html` — the HTML portfolio page for this lab
-- `README.md` — this detailed explanation of the work
-- `Sentiment Analysis - Traditional ML.ipynb` — classical ML implementation
-- `Sentiment Analysis - Deep Learning.ipynb` — deep learning implementation
-- `sentiment+labelled+sentences/sentiment labelled sentences/` — dataset files and notes
-
-## 9. How to run the notebooks
-
-Install the third-party packages used by the notebooks:
-
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn tensorflow jupyter
-```
-
-The notebooks import Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, and TensorFlow/Keras. The lab sheet also lists NLTK, but neither saved notebook imports it; the traditional notebook uses scikit-learn's English stop-word list instead. `re`, `random`, and `collections.Counter` are part of Python's standard library. TensorFlow availability and hardware support vary by operating system; CPU execution is sufficient for these notebooks.
-
-Then open the project in Jupyter or VS Code and run each notebook cell in order:
-
-```bash
-jupyter notebook
-```
-
-Open either:
-
-- `Sentiment Analysis - Traditional ML.ipynb`
-- `Sentiment Analysis - Deep Learning.ipynb`
-
-### Important note
-
-Both notebooks now use relative paths to the included dataset files. Run them with the Lab 1 folder as the working directory so the `sentiment+labelled+sentences/sentiment labelled sentences/` paths resolve. The traditional notebook uses forward slashes; the deep-learning notebook uses Windows-style backslashes, so change those separators if running on a non-Windows system.
-
-For example, replace the absolute paths with paths relative to the Lab 1 folder:
-
-```python
-from pathlib import Path
-
-dataset_dir = Path("sentiment+labelled+sentences") / "sentiment labelled sentences"
-file_paths = [
-    dataset_dir / "amazon_cells_labelled.txt",
-    dataset_dir / "imdb_labelled.txt",
-    dataset_dir / "yelp_labelled.txt",
-]
-```
-
-The `Path` form works across operating systems if you choose to replace the notebook's existing `file_paths` definitions.
-
-## 10. Conclusion
-
-This lab gave me practical experience with sentiment analysis using labelled review data. I implemented a traditional machine-learning workflow and then explored deep-learning models in a separate notebook. In these saved runs, CNN + LSTM had numerically higher accuracy and F1 than Multinomial Naive Bayes, but the different feature pipelines and evaluation splits mean this is not evidence that neural networks are generally better.
-
-This project was valuable because it helped me understand the full workflow of text classification: data preparation, feature extraction, model training, metric evaluation, and interpretation of results.
+- Load and combine labelled text files with pandas and inspect missing or duplicate data.
+- Clean text, create a normalized column, and compare it with the original reviews.
+- Explore positive and negative examples and compare their frequent words.
+- Use stratified train-test splitting for sentiment classification.
+- Convert text into BOW unigram/bigram features and compare them with TF-IDF.
+- Build scikit-learn pipelines and compare Logistic Regression, Naive Bayes, SVM, and SGD classifiers.
+- Interpret accuracy, precision, recall, and F1 score when evaluating and selecting a model.
+- Use a fitted text-classification pipeline to predict sentiment for new sentences.
+- Prepare text for neural models with tokenization, out-of-vocabulary handling, embeddings, and fixed-length padding.
+- Explain the roles of LSTM, GRU, bidirectional recurrent layers, and convolutional/recurrent hybrid models.
+- Apply validation-based early stopping, learning-rate reduction, and threshold selection.
+- Interpret class-specific performance and avoid direct model comparisons when experimental splits differ.

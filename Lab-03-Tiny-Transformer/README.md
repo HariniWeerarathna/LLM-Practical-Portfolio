@@ -2,7 +2,7 @@
 
 ## Laboratory Session
 
-**Laboratory number:** 3
+**Laboratory number:** 3  
 **Title:** Building a Transformer Language Model for TinyStories
 
 ## Objective

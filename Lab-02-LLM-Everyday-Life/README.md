@@ -1,8 +1,8 @@
-# Lab 02 – Group Activity: PackWise
+# Lab 02 - Group Activity: PackWise
 
 ## Laboratory Session
 
-**Laboratory:** Lab 02 – The Forgetful Student  
+**Laboratory:** Lab 02 - The Forgetful Student  
 **Activity:** Group product design and implementation  
 **Project:** PackWise
 

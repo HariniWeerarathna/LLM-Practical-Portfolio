@@ -39,6 +39,8 @@ Open `http://localhost:3000` and sign in using the local demo credentials docume
 
 ## Results and Evidence
 
+The group activity was presented through the [PackWise presentation](group-activity/Packwise.pptx).
+
 The screenshots below show the PackWise interface and its key workflows. They are available in the group's [Screenshots folder](group-activity/Screenshots).
 
 ### Today dashboard

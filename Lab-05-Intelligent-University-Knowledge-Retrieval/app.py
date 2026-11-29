@@ -101,7 +101,7 @@ def save_chat_history(messages: List[Dict[str, Any]]) -> bool:
     return True
 
 if "theme" not in st.session_state:
-    st.session_state.theme = "dark"
+    st.session_state.theme = "light"
 
 if "messages" not in st.session_state:
     try:
@@ -151,9 +151,9 @@ def get_cached_reranker():
 
 @st.cache_data(ttl=30, show_spinner=False)
 def get_ollama_status_and_models() -> Tuple[bool, List[str]]:
-    """Fast non-blocking check (0.4s timeout) so the UI never hangs."""
+    """Check Ollama availability without making the Streamlit UI block indefinitely."""
     try:
-        res = requests.get("http://localhost:11434/api/tags", timeout=0.4)
+        res = requests.get("http://localhost:11434/api/tags", timeout=2.0)
         if res.status_code == 200:
             models = [
                 m.get("name", "")
@@ -386,37 +386,37 @@ def remove_file_from_knowledge_graph(file_hashes: List[str]):
 def inject_custom_css(theme: str):
     if theme == "dark":
         p = {
-            "bg_main": "#0D0E12",
-            "bg_sec": "#13151C",
-            "bg_card": "#181B24",
-            "bg_hover": "#212532",
-            "text_pri": "#ECECEF",
-            "text_sec": "#9499A6",
-            "accent": "#D97757",
-            "accent_soft": "rgba(217, 119, 87, 0.14)",
-            "kg_accent": "#10B981",
-            "kg_soft": "rgba(16, 185, 129, 0.14)",
-            "border": "#262A36",
-            "shadow": "0 6px 24px rgba(0, 0, 0, 0.35)",
-            "code_bg": "#101217",
+            "bg_main": "#0F172A",
+            "bg_sec": "#111827",
+            "bg_card": "#1E293B",
+            "bg_hover": "#334155",
+            "text_pri": "#F8FAFC",
+            "text_sec": "#94A3B8",
+            "accent": "#818CF8",
+            "accent_soft": "rgba(129, 140, 248, 0.16)",
+            "kg_accent": "#2DD4BF",
+            "kg_soft": "rgba(45, 212, 191, 0.16)",
+            "border": "#334155",
+            "shadow": "0 8px 28px rgba(2, 6, 23, 0.38)",
+            "code_bg": "#111827",
             "color_scheme": "dark",
             "dataframe_filter": "invert(0.88) hue-rotate(180deg)",
         }
     else:
         p = {
-            "bg_main": "#FAF9F5",
-            "bg_sec": "#F2EFE9",
+            "bg_main": "#F8FAFC",
+            "bg_sec": "#EEF2FF",
             "bg_card": "#FFFFFF",
-            "bg_hover": "#EAE6DF",
-            "text_pri": "#191918",
-            "text_sec": "#666560",
-            "accent": "#C6613F",
-            "accent_soft": "rgba(198, 97, 63, 0.12)",
-            "kg_accent": "#059669",
-            "kg_soft": "rgba(5, 150, 105, 0.12)",
-            "border": "#E4E1D8",
-            "shadow": "0 4px 20px rgba(25, 25, 24, 0.06)",
-            "code_bg": "#F4F2ED",
+            "bg_hover": "#E0E7FF",
+            "text_pri": "#1E293B",
+            "text_sec": "#64748B",
+            "accent": "#4F46E5",
+            "accent_soft": "rgba(79, 70, 229, 0.12)",
+            "kg_accent": "#0D9488",
+            "kg_soft": "rgba(13, 148, 136, 0.12)",
+            "border": "#E2E8F0",
+            "shadow": "0 6px 24px rgba(79, 70, 229, 0.08)",
+            "code_bg": "#F1F5F9",
             "color_scheme": "light",
             "dataframe_filter": "none",
         }
@@ -1095,7 +1095,6 @@ def run_advanced_rag_stream(
     use_corrective: bool,
     use_multilingual: bool,
     total_chunks_count: int,
-    chat_history: list,
     status_container=None,
 ):
     """
@@ -1226,7 +1225,12 @@ def run_advanced_rag_stream(
 
     # --- STAGE 3: CROSS-ENCODER RERANKING & CORRECTIVE CHECK ---
     def rerank_candidates(documents: List[Document]) -> tuple[List[Document], float | None]:
-        if use_reranker and cross_encoder is not None and documents:
+        if (
+            use_reranker
+            and cross_encoder is not None
+            and documents
+            and query_language is None
+        ):
             pairs = [
                 [retrieval_question, document.page_content]
                 for document in documents
@@ -1244,9 +1248,15 @@ def run_advanced_rag_stream(
         return documents[:top_k], None
 
     if status_container and use_reranker and candidates:
-        status_container.write(
-            f"🎯 **Stage 3:** Reranking {len(candidates)} candidate chunks with Cross-Encoder..."
-        )
+        if query_language:
+            status_container.write(
+                "🎯 **Stage 3:** Keeping multilingual RRF order; the configured "
+                "Cross-Encoder is English-focused and is skipped for Sinhala/Tamil."
+            )
+        else:
+            status_container.write(
+                f"🎯 **Stage 3:** Reranking {len(candidates)} candidate chunks with Cross-Encoder..."
+            )
     reranked_docs, confidence = rerank_candidates(candidates)
     quality_failed = should_retry_retrieval(
         len(reranked_docs), confidence
@@ -1286,7 +1296,7 @@ def run_advanced_rag_stream(
     )
 
     # --- STAGE 4: CONTEXTUAL COMPRESSION ---
-    if use_compression and reranked_docs:
+    if use_compression and reranked_docs and query_language is None:
         if status_container:
             status_container.write("✂️ **Stage 4:** Applying contextual sentence compression...")
         compressed_docs: List[Document] = []
@@ -1312,6 +1322,12 @@ def run_advanced_rag_stream(
                 compressed_docs.append(d)
         final_docs = compressed_docs
     else:
+        if use_compression and reranked_docs and query_language:
+            if status_container:
+                status_container.write(
+                    "✂️ **Stage 4:** Skipping English Cross-Encoder compression "
+                    "for Sinhala/Tamil passages."
+                )
         final_docs = reranked_docs
 
     # --- STAGE 4.5: KNOWLEDGE GRAPH RETRIEVAL ---
@@ -1345,25 +1361,18 @@ def run_advanced_rag_stream(
         else "No matching context found in the vector database."
     )
 
-    recent_turns = ""
-    for msg in chat_history[-4:]:
-        role_label = "User" if msg["role"] == "user" else "Assistant"
-        recent_turns += f"{role_label}: {msg['content']}\n"
-
     prompt_template = PromptTemplate.from_template(
         "You are an expert university handbook and document analyst.\n"
         "Answer in the same language as the user's question, using ONLY the provided Context and Knowledge Graph Facts below.\n"
         "- Cite the source document and page number naturally when stating facts, requirements, module details, or rules (e.g., [Page X]).\n"
         "- Format lists, prerequisites, and technical details cleanly using Markdown.\n"
         "- If the answer is not present in the context, state clearly that the uploaded documents do not contain that information.\n\n"
-        "Recent Conversation:\n{history}\n\n"
         "Retrieved Context & Knowledge Graph:\n{context}\n\n"
         "Question: {question}\n\n"
         "Grounded Answer:"
     )
 
     final_prompt = prompt_template.format(
-        history=recent_turns.strip() or "None",
         context=context_text,
         question=query,
     )
@@ -1673,7 +1682,6 @@ if st.session_state.active_view == "💬 AI Chat":
                                     use_corrective=use_corrective,
                                     use_multilingual=use_multilingual,
                                     total_chunks_count=total_chunks,
-                                    chat_history=st.session_state.messages[:-1],
                                     status_container=status_box,
                                 )
                             )
@@ -1997,9 +2005,9 @@ def render_evaluation_workspace():
         with st.expander("Evaluation settings"):
             generate_answers = st.toggle(
                 "Generate answers",
-                value=True,
+                value=False,
                 key="eval_generate_answers",
-                help="Generates one answer for each of the three retrieval configurations.",
+                help="Off by default for faster retrieval-only evaluation. When enabled, generates one answer for each of the seven configurations per question.",
             )
             corrective_threshold = st.slider(
                 "Corrective retry relevance threshold",
@@ -2011,19 +2019,38 @@ def render_evaluation_workspace():
                 help="Cross-encoder relevance score below this value triggers one corrective retry.",
             )
 
+        if not ollama_ok:
+            st.warning(
+                "Ollama is not reachable. Start it with `ollama serve`, then refresh this page."
+            )
+        if total_chunks == 0:
+            st.warning(
+                "No indexed chunks are available. Upload or sync a PDF in the Data Ingestion Hub."
+            )
+
         if st.button(
-            "🚀 Run baseline vs hybrid evaluation",
+            "🚀 Run baseline, hybrid, and multilingual evaluation",
             type="primary",
             use_container_width=True,
             disabled=not ollama_ok or total_chunks == 0,
         ):
             try:
+                setup_progress = st.status(
+                    "Preparing the vector index, BM25 index, and reranker...",
+                    expanded=True,
+                )
                 vectorstore = get_cached_vectorstore()
                 bm25_index, corpus_texts, corpus_metas = get_cached_lexical_index(
                     selected_doc_scope, total_chunks
                 )
-                reranker = get_cached_reranker()
+                with st.spinner("Loading the Cross-Encoder reranker if needed..."):
+                    reranker = get_cached_reranker()
                 llm = OllamaLLM(model=llm_model, temperature=0.0)
+                setup_progress.update(
+                    label="Evaluation setup complete.",
+                    state="complete",
+                    expanded=False,
+                )
                 if reranker is None:
                     st.warning(
                         "The cross-encoder could not be loaded. Hybrid results will use RRF order without reranking, "
@@ -2032,11 +2059,20 @@ def render_evaluation_workspace():
 
                 question_results: List[Dict[str, Any]] = []
                 progress = st.progress(0)
+                question_failed = False
                 with st.status(
                     "Running baseline, hybrid, corrective, knowledge graph, and multilingual retrieval...",
                     expanded=True,
                 ) as evaluation_status:
                     for row_index, row in enumerate(dataset_rows):
+                        evaluation_status.update(
+                            label=(
+                                f"Evaluating question {row_index + 1} "
+                                f"of {len(dataset_rows)}..."
+                            ),
+                            state="running",
+                            expanded=True,
+                        )
                         question = row["question"]
                         supporting_documents = [
                             filename.strip()
@@ -2179,8 +2215,9 @@ def render_evaluation_workspace():
                                         )
                                     )
                                 ).strip().strip('"')
-                            multilingual_candidates = retrieve_hybrid_candidates(
-                                queries=list(dict.fromkeys([multilingual_query, question])),
+
+                            native_candidates = retrieve_hybrid_candidates(
+                                queries=[question],
                                 vectorstore=vectorstore,
                                 bm25_index=bm25_index,
                                 corpus_texts=corpus_texts,
@@ -2190,10 +2227,46 @@ def render_evaluation_workspace():
                                 selected_doc=selected_doc_scope,
                                 candidate_limit=20,
                             )
-                            multilingual_docs, _ = _rerank_evaluation_documents(
-                                multilingual_query,
-                                multilingual_candidates,
+                            native_multilingual_docs, _ = _rerank_evaluation_documents(
+                                question,
+                                native_candidates,
                                 reranker,
+                                top_k=5,
+                            )
+
+                            translated_candidates = retrieve_hybrid_candidates(
+                                queries=[multilingual_query],
+                                vectorstore=vectorstore,
+                                bm25_index=bm25_index,
+                                corpus_texts=corpus_texts,
+                                corpus_metas=corpus_metas,
+                                dense_k=10,
+                                fetch_k=30,
+                                selected_doc=selected_doc_scope,
+                                candidate_limit=20,
+                            )
+                            translated_query_docs, _ = _rerank_evaluation_documents(
+                                multilingual_query,
+                                translated_candidates,
+                                None,
+                                top_k=5,
+                            )
+
+                            cross_lingual_candidates = retrieve_hybrid_candidates(
+                                queries=list(dict.fromkeys([question, multilingual_query])),
+                                vectorstore=vectorstore,
+                                bm25_index=bm25_index,
+                                corpus_texts=corpus_texts,
+                                corpus_metas=corpus_metas,
+                                dense_k=10,
+                                fetch_k=30,
+                                selected_doc=selected_doc_scope,
+                                candidate_limit=20,
+                            )
+                            cross_lingual_docs, _ = _rerank_evaluation_documents(
+                                multilingual_query,
+                                cross_lingual_candidates,
+                                None,
                                 top_k=5,
                             )
                             multilingual_retrieval_seconds = (
@@ -2205,7 +2278,9 @@ def render_evaluation_workspace():
                                 "hybrid": hybrid_docs,
                                 "corrective": corrective_docs,
                                 "knowledge_graph": hybrid_docs,
-                                "multilingual": multilingual_docs,
+                                "native_multilingual": native_multilingual_docs,
+                                "translated_query": translated_query_docs,
+                                "cross_lingual": cross_lingual_docs,
                             }
                             answers: Dict[str, str] = {}
                             answer_seconds: Dict[str, float] = {}
@@ -2288,7 +2363,11 @@ def render_evaluation_workspace():
                                 }
                             )
                         except Exception as exc:
-                            st.error(f"Question {row_index + 1} failed: {exc}")
+                            question_failed = True
+                            st.error(
+                                f"Question {row_index + 1} failed; "
+                                f"later questions were not run: {exc}"
+                            )
                             break
 
                         progress.progress((row_index + 1) / len(dataset_rows))
@@ -2300,7 +2379,16 @@ def render_evaluation_workspace():
                 st.session_state.evaluation_has_answers = generate_answers
                 st.session_state.evaluation_threshold = corrective_threshold
                 st.session_state.evaluation_model = llm_model
-                if question_results:
+                if question_failed and question_results:
+                    st.warning(
+                        f"Partial results are available for {len(question_results)} "
+                        f"of {len(dataset_rows)} questions."
+                    )
+                elif question_failed:
+                    st.warning(
+                        "No results were produced. See the question error above."
+                    )
+                elif question_results:
                     st.success(
                         f"Evaluation finished for {len(question_results)} question(s)."
                     )
@@ -2323,7 +2411,9 @@ def render_evaluation_workspace():
             "hybrid": "BM25 + vector + RRF + reranking",
             "corrective": "Hybrid + corrective retry",
             "knowledge_graph": "Hybrid + Knowledge Graph",
-            "multilingual": "Multilingual retrieval",
+            "native_multilingual": "Native-language embedding",
+            "translated_query": "Translated-query retrieval",
+            "cross_lingual": "Cross-lingual RRF",
         }
 
         def average_metric(method_name: str, metric_name: str) -> float | None:
@@ -2424,7 +2514,9 @@ def render_evaluation_workspace():
             "hybrid",
             "corrective",
             "knowledge_graph",
-            "multilingual",
+            "native_multilingual",
+            "translated_query",
+            "cross_lingual",
         ]
         for result_index, result in enumerate(results):
             with st.container(border=True):
@@ -2450,7 +2542,7 @@ def render_evaluation_workspace():
                                 )
                             )
 
-                method_columns = st.columns(5)
+                method_columns = st.columns(7)
                 for method_index, method_name in enumerate(methods_to_review):
                     method_result = result["methods"][method_name]
                     with method_columns[method_index]:
@@ -2477,7 +2569,7 @@ def render_evaluation_workspace():
                             )
                             if facts:
                                 st.write("\n".join(f"- {fact}" for fact in facts[:4]))
-                        if method_name == "multilingual" and result["query_language"]:
+                        if method_name in {"native_multilingual", "translated_query", "cross_lingual"} and result["query_language"]:
                             st.caption(
                                 f"{result['query_language']} → English: "
                                 f"{result['translated_query']}"
@@ -2526,9 +2618,13 @@ def render_evaluation_workspace():
             "knowledge_graph_fact_count",
             "knowledge_graph_fact_recall_at_5",
             "knowledge_graph_fact_mrr",
-            "multilingual_recall_at_5",
-            "multilingual_mrr",
             "multilingual_retrieval_seconds",
+            "native_multilingual_recall_at_5",
+            "native_multilingual_mrr",
+            "translated_query_recall_at_5",
+            "translated_query_mrr",
+            "cross_lingual_recall_at_5",
+            "cross_lingual_mrr",
             "query_language",
             "translated_query",
             "retry_count",
@@ -2593,7 +2689,11 @@ def _rerank_evaluation_documents(
     reranker,
     top_k: int,
 ) -> tuple[List[Document], float | None]:
-    if reranker is None or not documents:
+    if (
+        reranker is None
+        or not documents
+        or detect_query_language(query) is not None
+    ):
         return documents[:top_k], None
 
     pairs = [[query, document.page_content] for document in documents]

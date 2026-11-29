@@ -3,7 +3,6 @@
 ## Laboratory Session
 
 **Laboratory number:** 5  
-**Course:** PUSL 3205 - Large Language Models and Generative AI  
 **Title:** From Naive RAG to Intelligent University Knowledge Retrieval
 
 ## Objective
@@ -166,11 +165,11 @@ The template, saved datasets, and CSV export controls are available in the Evalu
 
 | Group | Implementation in Lab 5 |
 |---|---|
-| 1 — Hybrid Retrieval and Reranking | BM25, vector retrieval, RRF, Cross-Encoder reranking, and retrieval metrics are implemented. |
-| 2 — Context-Aware / Hierarchical RAG | Not implemented. Ingestion uses fixed-size character chunks rather than section-based or parent-child retrieval. |
-| 3 — Corrective and Evidence-Verified RAG | English queries can trigger one corrective retry on low Cross-Encoder confidence; if evidence remains weak, retrieved passages are removed. Without Cross-Encoder confidence, only empty retrieval triggers a retry. Sinhala/Tamil chat skips confidence-based filtering, and abstention accuracy is not separately benchmarked. |
-| 4 — Knowledge Graph RAG | Programme, module, faculty/department, duration, credit, requirement, and explicit prerequisite facts can be extracted and retrieved. |
-| 5 — Multilingual University RAG | English, Sinhala, and Tamil questions are evaluated through the Native-language embedding, Translated-query retrieval, and Cross-lingual RRF routes. All use the same embedding model; Recall@5 and MRR are exported for each route. |
+| 1 - Hybrid Retrieval and Reranking | BM25, vector retrieval, RRF, Cross-Encoder reranking, and retrieval metrics are implemented. |
+| 2 - Context-Aware / Hierarchical RAG | Not implemented. Ingestion uses fixed-size character chunks rather than section-based or parent-child retrieval. |
+| 3 - Corrective and Evidence-Verified RAG | English queries can trigger one corrective retry on low Cross-Encoder confidence; if evidence remains weak, retrieved passages are removed. Without Cross-Encoder confidence, only empty retrieval triggers a retry. Sinhala/Tamil chat skips confidence-based filtering, and abstention accuracy is not separately benchmarked. |
+| 4 - Knowledge Graph RAG | Programme, module, faculty/department, duration, credit, requirement, and explicit prerequisite facts can be extracted and retrieved. |
+| 5 - Multilingual University RAG | English, Sinhala, and Tamil questions are evaluated through the Native-language embedding, Translated-query retrieval, and Cross-lingual RRF routes. All use the same embedding model; Recall@5 and MRR are exported for each route. |
 
 ## Repository Files and Running the Application
 

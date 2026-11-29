@@ -150,9 +150,16 @@ The training loop:
 
 The initial run reduced validation loss from `165.5875` at step 1 to `2.8125` at step 20,000. Continued training improved the best validation loss to **2.4876**.
 
-**Files and Evidence:** `Screenshots/6 - Transformer Model Training.png`
+After the first 20,000 updates, I load the saved best checkpoint and create a fresh AdamW optimizer for the additional training phase. I continue with another 20,000 updates, evaluate every 1,000 steps, save a new checkpoint whenever validation loss improves, and finally use `model.eval()` before loading the best checkpoint and generating stories.
 
-![Transformer training progress](Screenshots/6%20-%20Transformer%20Model%20Training.png)
+**Files and Evidence:**
+
+- `Screenshots/6.1 - Transformer Model Training.png`
+- `Screenshots/6.2 - Transformer Model Training.png`
+
+![Initial 20,000 training steps](Screenshots/6.1%20-%20Transformer%20Model%20Training.png)
+
+![Additional 20,000 training steps](Screenshots/6.2%20-%20Transformer%20Model%20Training.png)
 
 ### 7. Monitor training and validation loss
 
@@ -282,7 +289,8 @@ Lab 3 - Tiny Stories Transformer/
     ├── 4.1 - Define transformer configuration.png
     ├── 4.2 - Test transformer architecture.png
     ├── 5 - Initialize Model.png
-    ├── 6 - Transformer Model Training.png
+    ├── 6.1 - Transformer Model Training.png
+    ├── 6.2 - Transformer Model Training.png
     ├── 7 - Plot Training and Validation Loss.png
     ├── 8 - Best Checkpoint Validation Loss.png
     ├── 9 - Compare temperature settings.png

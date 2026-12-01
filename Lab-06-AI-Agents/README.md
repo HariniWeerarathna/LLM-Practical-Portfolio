@@ -2,7 +2,7 @@
 
 ## Laboratory Session
 
-**Laboratory number:** 6
+**Laboratory number:** 6<br>
 **Title:** Building an AI Agent System
 
 ## Objective

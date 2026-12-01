@@ -329,17 +329,20 @@ def render_calendar_actions() -> None:
                 "Description",
                 key="calendar_event_description",
             )
+            st.caption(
+                "Timed: YYYY-MM-DDTHH:MM (e.g. 2026-12-03T14:30). "
+                "All-day: YYYY-MM-DD. Leave End blank for one day; timed "
+                "events default to 1 hour."
+            )
             start_column, end_column = st.columns(2, gap="small")
             with start_column:
                 event_start = st.text_input(
-                    "Start date and time",
-                    placeholder="2026-11-25T14:30",
+                    "Start date / time",
                     key="calendar_event_start",
                 )
             with end_column:
                 event_end = st.text_input(
-                    "End date and time",
-                    placeholder="2026-11-25T15:30",
+                    "End date / time",
                     key="calendar_event_end",
                 )
             create_event = st.form_submit_button(
@@ -358,9 +361,13 @@ def render_calendar_actions() -> None:
                 }
             )
             st.session_state.latest_calendar_result = calendar_result
+            event_schedule = (
+                f"({event_start})"
+                if not event_end.strip()
+                else f"({event_start} to {event_end})"
+            )
             record_direct_tool_result(
-                f"Create calendar event: {event_title} "
-                f"({event_start} to {event_end})",
+                f"Create calendar event: {event_title} {event_schedule}",
                 calendar_result,
             )
             st.rerun()
@@ -632,6 +639,10 @@ st.markdown(
         border: 1px solid {palette["border"]};
         border-radius: 13px;
         padding: .55rem .75rem;
+    }}
+    div[data-testid="stChatMessage"] li,
+    div[data-testid="stChatMessage"] li p {{
+        color: {palette["text"]} !important;
     }}
     [data-testid="stChatInput"] {{
         background: {palette["surface"]};

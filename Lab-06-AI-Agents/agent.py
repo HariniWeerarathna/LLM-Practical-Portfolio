@@ -739,6 +739,10 @@ IMPORTANT RULES:
    Use list_today_calendar_events to check today's schedule.
    Use create_calendar_event to add an event. Confirm the requested
    title and date/time with the user if any details are unclear.
+   For an all-day event, use YYYY-MM-DD dates without times. If the user
+   gives only one date, pass it as the start date and leave the end date empty.
+   For date ranges, treat the entered end date as inclusive.
+   For timed events without an end time, use the default one-hour duration.
 
 11. TOOL EXECUTION:
    Do not claim that an action was completed unless the

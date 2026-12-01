@@ -1,5 +1,5 @@
 import os
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -18,14 +18,22 @@ def _parse_event_datetime(value: str, field_name: str) -> datetime:
         parsed = datetime.fromisoformat(value)
     except ValueError as error:
         raise ValueError(
-            f"{field_name} must be an ISO datetime, for example "
-            "'2026-11-24T14:30'."
+            f"{field_name} must be an ISO date or datetime, for example "
+            "'2026-11-24' or '2026-11-24T14:30'."
         ) from error
 
     timezone = _timezone()
     if parsed.tzinfo is None:
         return parsed.replace(tzinfo=timezone)
     return parsed.astimezone(timezone)
+
+
+def _parse_event_date(value: str) -> date | None:
+    try:
+        parsed = date.fromisoformat(value)
+    except ValueError:
+        return None
+    return parsed if parsed.isoformat() == value else None
 
 
 def _get_calendar_service():
@@ -117,31 +125,87 @@ def list_today_calendar_events() -> str:
 def create_calendar_event(
     title: str,
     start_datetime: str,
-    end_datetime: str,
+    end_datetime: str = "",
     description: str = "",
 ) -> str:
-    """Create a Google Calendar event using ISO datetimes in the configured timezone."""
+    """Create an all-day event from ISO dates or a timed event from ISO datetimes.
+
+    Timed events without an end default to one hour.
+    """
     try:
         if not title.strip():
             return "Event title cannot be empty."
-        start = _parse_event_datetime(start_datetime, "start_datetime")
-        end = _parse_event_datetime(end_datetime, "end_datetime")
-        if end <= start:
-            return "Event end_datetime must be later than start_datetime."
+        if not start_datetime.strip():
+            return "Enter a start date or datetime."
 
-        timezone = _timezone()
-        event = {
-            "summary": title.strip(),
-            "description": description,
-            "start": {
-                "dateTime": start.isoformat(),
-                "timeZone": str(timezone),
-            },
-            "end": {
-                "dateTime": end.isoformat(),
-                "timeZone": str(timezone),
-            },
-        }
+        start_date = _parse_event_date(start_datetime)
+        timed_start = None
+        timed_end = None
+        if not end_datetime.strip():
+            if start_date is None:
+                timed_start = _parse_event_datetime(
+                    start_datetime,
+                    "start_datetime",
+                )
+                timed_end = timed_start + timedelta(hours=1)
+                end_date = None
+            else:
+                end_date = start_date
+        else:
+            end_date = _parse_event_date(end_datetime)
+
+        all_day_start = None
+        all_day_end = None
+        if (start_date is None) != (end_date is None):
+            return (
+                "Enter dates for both fields for an all-day event, or include "
+                "times for both fields."
+            )
+
+        if start_date is not None and end_date is not None:
+            all_day_start, all_day_end = start_date, end_date
+        else:
+            start = timed_start or _parse_event_datetime(
+                start_datetime,
+                "start_datetime",
+            )
+            end = timed_end or _parse_event_datetime(
+                end_datetime,
+                "end_datetime",
+            )
+            if (
+                start.hour == start.minute == start.second == start.microsecond == 0
+                and end.hour == end.minute == end.second == end.microsecond == 0
+            ):
+                all_day_start, all_day_end = start.date(), end.date()
+            else:
+                if end <= start:
+                    return "Event end_datetime must be later than start_datetime."
+
+                timezone = _timezone()
+                event = {
+                    "summary": title.strip(),
+                    "description": description,
+                    "start": {
+                        "dateTime": start.isoformat(),
+                        "timeZone": str(timezone),
+                    },
+                    "end": {
+                        "dateTime": end.isoformat(),
+                        "timeZone": str(timezone),
+                    },
+                }
+
+        if all_day_start is not None and all_day_end is not None:
+            if all_day_end < all_day_start:
+                return "Event end date must be the same as or later than its start date."
+            event = {
+                "summary": title.strip(),
+                "description": description,
+                "start": {"date": all_day_start.isoformat()},
+                "end": {"date": (all_day_end + timedelta(days=1)).isoformat()},
+            }
+
         created = (
             _get_calendar_service()
             .events()
@@ -150,6 +214,12 @@ def create_calendar_event(
         )
     except Exception as error:
         return f"Could not create Google Calendar event: {error}"
+
+    if all_day_start is not None and all_day_end is not None:
+        return (
+            f"Created all-day calendar event '{created.get('summary', title)}' "
+            f"({all_day_start.isoformat()} to {all_day_end.isoformat()})."
+        )
 
     return (
         f"Created calendar event '{created.get('summary', title)}' "

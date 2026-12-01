@@ -94,10 +94,10 @@ Final-Reflection.md
 
 ## Privacy and Submission Notes
 
-- Do not submit OAuth credentials or refresh tokens.
-- `credentials.json` and generated Google OAuth tokens must remain local.
-- Local virtual environments, cached models, databases, and generated runtime files should not be submitted unless specifically requested.
-- API keys and environment-specific secrets must not be committed to source control.
+- OAuth credentials and refresh tokens are not part of the submitted source code.
+- `credentials.json` and generated Google OAuth tokens remain local.
+- Local virtual environments, cached models, databases, and generated runtime files are excluded unless they are specifically required.
+- API keys and environment-specific secrets are not committed to source control.
 
 ## Final Reflection
 

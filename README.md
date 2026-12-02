@@ -33,15 +33,15 @@ Each laboratory folder contains its implementation, screenshots or generated evi
 
 ## Portfolio Summary
 
-### Lab 1 - Sentiment Analysis
+### Lab 1 - Machine Learning
 
 Lab 1 compared traditional machine-learning and deep-learning approaches for sentiment classification. The traditional implementation cleaned review text, explored labelled examples, created Bag-of-Words features, split the data, trained several classifiers, and compared their evaluation metrics. The deep-learning extension prepared integer token sequences and compared recurrent and hybrid neural architectures.
 
-### Lab 2 - Everyday LLM Application
+### Lab 2 - LLM Everyday Life
 
 Lab 2 was a group application-design activity centred on PackWise, a student preparation assistant. The project explored daily checklists, schedules, forgotten-item priorities, and an LLM assistant through a responsive Next.js interface.
 
-### Lab 3 - Transformer Language Model
+### Lab 3 - Tiny Transformer
 
 Lab 3 implemented a decoder-only Transformer from scratch for TinyStories. It covered dataset preparation, BPE tokenization, causal attention, next-token prediction, training and validation, temperature-controlled generation, checkpointing, and a Gradio chat interface.
 
@@ -49,11 +49,11 @@ Lab 3 implemented a decoder-only Transformer from scratch for TinyStories. It co
 
 Lab 4 created a synthetic computer-shop question-and-answer dataset and used LoRA through PEFT and TRL to adapt a pretrained Qwen instruction model. It covered chat formatting, supervised fine-tuning, checkpointing, adapter saving, and qualitative comparison of base and fine-tuned responses.
 
-### Lab 5 - Advanced RAG
+### Lab 5 - Intelligent University Knowledge-Retrieval
 
 Lab 5 developed an intelligent university knowledge-retrieval system. Its enhancements included hybrid vector and lexical retrieval, reciprocal rank fusion, reranking, corrective retrieval, contextual compression, knowledge graphs, and multilingual query handling.
 
-### Lab 6 - AI Agent with Tools
+### Lab 6 - AI Agents
 
 Lab 6 built Nexora AI, a Streamlit-based agent using a local Ollama LLM and LangChain tool calling. The implementation includes safe calculation, desktop actions, persistent SQLite memory, university RAG, and Google Calendar event listing and creation.
 

@@ -29,7 +29,7 @@ Each laboratory folder contains its implementation, screenshots or generated evi
 | 3 | Building a Transformer for TinyStories | PyTorch, Hugging Face, BPE, Gradio | [Lab 3 README](./Lab-03-Tiny-Transformer/README.md) |
 | 4 | Fine-Tuning an LLM using LoRA/QLoRA | Transformers, PEFT, LoRA, TRL | [Lab 4 README](./Lab-04-Fine-Tuning-an-LLM/README.md) |
 | 5 | Intelligent University Knowledge Retrieval | LangChain, Ollama, ChromaDB, Streamlit, RAG | [Lab 5 README](./Lab-05-Intelligent-University-Knowledge-Retrieval/README.md) |
-| 6 | Building a Tool-Using AI Agent | LangChain, Ollama, SQLite, Streamlit, Google Calendar | [Lab 6 README](./Lab-06-AI-Agents/README.md) |
+| 6 | AI Agent System | LangChain, Ollama, SQLite, Streamlit, Google Calendar | [Lab 6 README](./Lab-06-AI-Agents/README.md) |
 
 ## Portfolio Summary
 

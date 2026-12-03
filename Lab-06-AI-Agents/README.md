@@ -1,4 +1,4 @@
-# Lab 6 - AI Agent System with RAG and Desktop Actions
+# Lab 6 - AI Agent System
 
 ## Laboratory Session
 

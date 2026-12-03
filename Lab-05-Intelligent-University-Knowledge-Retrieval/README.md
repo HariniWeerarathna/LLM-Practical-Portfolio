@@ -1,4 +1,4 @@
-# Lab 5 - Intelligent University Knowledge Retrieval Using Advanced RAG
+# Lab 5 - Intelligent University Knowledge Retrieval 
 
 ## Laboratory Session
 
